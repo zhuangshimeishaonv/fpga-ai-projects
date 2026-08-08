@@ -1,0 +1,8 @@
+{
+  "HCoefficientNmseDb": -112.68274366990269,
+  "ConvolutionWorstSnapshotNmseDb": -109.72964891647737,
+  "MaximumDelayErrorSamples": 0.49986778188031167,
+  "RmsDelaySpreadCdfRelativeError": 0.006440917786969637,
+  "TemporalAcfRelativeError": 1.7174055244097522E-7,
+  "Result": "PASS"
+}

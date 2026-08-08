@@ -1,0 +1,18 @@
+{
+  "case": "baseline",
+  "config": [
+    3,
+    4,
+    2,
+    1,
+    5,
+    4,
+    80,
+    20,
+    250000000
+  ],
+  "frames": 8,
+  "paths": 80,
+  "generation_seconds": 1.3430000000007567,
+  "board_crc32": "86417A3C"
+}

@@ -1,0 +1,18 @@
+{
+  "case": "clusters_12",
+  "config": [
+    3,
+    4,
+    2,
+    1,
+    5,
+    4,
+    80,
+    12,
+    250000000
+  ],
+  "frames": 8,
+  "paths": 80,
+  "generation_seconds": 1.0940000000045984,
+  "board_crc32": "3C2EE838"
+}

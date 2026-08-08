@@ -1,0 +1,1415 @@
+{
+  "format": "qwen2g_layout_v1",
+  "constants": {
+    "model_base": 16777216,
+    "model_end": 1627389952,
+    "model_used_end": 1563824640,
+    "model_bytes": 1547047424,
+    "model_headroom_bytes": 63565312,
+    "rope_offset": 65536,
+    "rope_bytes": 1048576,
+    "key_cache_offset": 1627389952,
+    "value_cache_offset": 1744830464,
+    "kv_tensor_bytes": 117440512,
+    "kv_used_end": 1862270976,
+    "activation_base": 1879048192,
+    "command_base": 2030043136,
+    "hidden_size": 1536,
+    "intermediate_size": 8960,
+    "num_layers": 28,
+    "vocab_size": 151936,
+    "qkv_rows": 2048,
+    "num_kv_heads": 2,
+    "head_dim": 128,
+    "context": 4096,
+    "activation_bits": 24,
+    "activation_fraction_bits": 10,
+    "kv_word_bytes": 64
+  },
+  "embedding": {
+    "name": "embedding",
+    "weight_offset": 16777216,
+    "weight_bytes": 233373696,
+    "scale_offset": 250150912,
+    "scale_bytes": 607744,
+    "bias_offset": 4294967295,
+    "bias_bytes": 0,
+    "rows": 151936,
+    "cols": 1536
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "attn_norm_offset": 250758656,
+      "qkv": {
+        "name": "layers.0.qkv",
+        "weight_offset": 250761728,
+        "weight_bytes": 3145728,
+        "scale_offset": 253907456,
+        "scale_bytes": 8192,
+        "bias_offset": 253915648,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.0.o",
+        "weight_offset": 253919744,
+        "weight_bytes": 2359296,
+        "scale_offset": 256279040,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 256285184,
+      "gate_up": {
+        "name": "layers.0.gate_up",
+        "weight_offset": 256288256,
+        "weight_bytes": 27525120,
+        "scale_offset": 283813376,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.0.down",
+        "weight_offset": 283885056,
+        "weight_bytes": 13762560,
+        "scale_offset": 297647616,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 1,
+      "attn_norm_offset": 297653760,
+      "qkv": {
+        "name": "layers.1.qkv",
+        "weight_offset": 297656832,
+        "weight_bytes": 3145728,
+        "scale_offset": 300802560,
+        "scale_bytes": 8192,
+        "bias_offset": 300810752,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.1.o",
+        "weight_offset": 300814848,
+        "weight_bytes": 2359296,
+        "scale_offset": 303174144,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 303180288,
+      "gate_up": {
+        "name": "layers.1.gate_up",
+        "weight_offset": 303183360,
+        "weight_bytes": 27525120,
+        "scale_offset": 330708480,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.1.down",
+        "weight_offset": 330780160,
+        "weight_bytes": 13762560,
+        "scale_offset": 344542720,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 2,
+      "attn_norm_offset": 344548864,
+      "qkv": {
+        "name": "layers.2.qkv",
+        "weight_offset": 344551936,
+        "weight_bytes": 3145728,
+        "scale_offset": 347697664,
+        "scale_bytes": 8192,
+        "bias_offset": 347705856,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.2.o",
+        "weight_offset": 347709952,
+        "weight_bytes": 2359296,
+        "scale_offset": 350069248,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 350075392,
+      "gate_up": {
+        "name": "layers.2.gate_up",
+        "weight_offset": 350078464,
+        "weight_bytes": 27525120,
+        "scale_offset": 377603584,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.2.down",
+        "weight_offset": 377675264,
+        "weight_bytes": 13762560,
+        "scale_offset": 391437824,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 3,
+      "attn_norm_offset": 391443968,
+      "qkv": {
+        "name": "layers.3.qkv",
+        "weight_offset": 391447040,
+        "weight_bytes": 3145728,
+        "scale_offset": 394592768,
+        "scale_bytes": 8192,
+        "bias_offset": 394600960,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.3.o",
+        "weight_offset": 394605056,
+        "weight_bytes": 2359296,
+        "scale_offset": 396964352,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 396970496,
+      "gate_up": {
+        "name": "layers.3.gate_up",
+        "weight_offset": 396973568,
+        "weight_bytes": 27525120,
+        "scale_offset": 424498688,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.3.down",
+        "weight_offset": 424570368,
+        "weight_bytes": 13762560,
+        "scale_offset": 438332928,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 4,
+      "attn_norm_offset": 438339072,
+      "qkv": {
+        "name": "layers.4.qkv",
+        "weight_offset": 438342144,
+        "weight_bytes": 3145728,
+        "scale_offset": 441487872,
+        "scale_bytes": 8192,
+        "bias_offset": 441496064,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.4.o",
+        "weight_offset": 441500160,
+        "weight_bytes": 2359296,
+        "scale_offset": 443859456,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 443865600,
+      "gate_up": {
+        "name": "layers.4.gate_up",
+        "weight_offset": 443868672,
+        "weight_bytes": 27525120,
+        "scale_offset": 471393792,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.4.down",
+        "weight_offset": 471465472,
+        "weight_bytes": 13762560,
+        "scale_offset": 485228032,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 5,
+      "attn_norm_offset": 485234176,
+      "qkv": {
+        "name": "layers.5.qkv",
+        "weight_offset": 485237248,
+        "weight_bytes": 3145728,
+        "scale_offset": 488382976,
+        "scale_bytes": 8192,
+        "bias_offset": 488391168,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.5.o",
+        "weight_offset": 488395264,
+        "weight_bytes": 2359296,
+        "scale_offset": 490754560,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 490760704,
+      "gate_up": {
+        "name": "layers.5.gate_up",
+        "weight_offset": 490763776,
+        "weight_bytes": 27525120,
+        "scale_offset": 518288896,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.5.down",
+        "weight_offset": 518360576,
+        "weight_bytes": 13762560,
+        "scale_offset": 532123136,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 6,
+      "attn_norm_offset": 532129280,
+      "qkv": {
+        "name": "layers.6.qkv",
+        "weight_offset": 532132352,
+        "weight_bytes": 3145728,
+        "scale_offset": 535278080,
+        "scale_bytes": 8192,
+        "bias_offset": 535286272,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.6.o",
+        "weight_offset": 535290368,
+        "weight_bytes": 2359296,
+        "scale_offset": 537649664,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 537655808,
+      "gate_up": {
+        "name": "layers.6.gate_up",
+        "weight_offset": 537658880,
+        "weight_bytes": 27525120,
+        "scale_offset": 565184000,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.6.down",
+        "weight_offset": 565255680,
+        "weight_bytes": 13762560,
+        "scale_offset": 579018240,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 7,
+      "attn_norm_offset": 579024384,
+      "qkv": {
+        "name": "layers.7.qkv",
+        "weight_offset": 579027456,
+        "weight_bytes": 3145728,
+        "scale_offset": 582173184,
+        "scale_bytes": 8192,
+        "bias_offset": 582181376,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.7.o",
+        "weight_offset": 582185472,
+        "weight_bytes": 2359296,
+        "scale_offset": 584544768,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 584550912,
+      "gate_up": {
+        "name": "layers.7.gate_up",
+        "weight_offset": 584553984,
+        "weight_bytes": 27525120,
+        "scale_offset": 612079104,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.7.down",
+        "weight_offset": 612150784,
+        "weight_bytes": 13762560,
+        "scale_offset": 625913344,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 8,
+      "attn_norm_offset": 625919488,
+      "qkv": {
+        "name": "layers.8.qkv",
+        "weight_offset": 625922560,
+        "weight_bytes": 3145728,
+        "scale_offset": 629068288,
+        "scale_bytes": 8192,
+        "bias_offset": 629076480,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.8.o",
+        "weight_offset": 629080576,
+        "weight_bytes": 2359296,
+        "scale_offset": 631439872,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 631446016,
+      "gate_up": {
+        "name": "layers.8.gate_up",
+        "weight_offset": 631449088,
+        "weight_bytes": 27525120,
+        "scale_offset": 658974208,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.8.down",
+        "weight_offset": 659045888,
+        "weight_bytes": 13762560,
+        "scale_offset": 672808448,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 9,
+      "attn_norm_offset": 672814592,
+      "qkv": {
+        "name": "layers.9.qkv",
+        "weight_offset": 672817664,
+        "weight_bytes": 3145728,
+        "scale_offset": 675963392,
+        "scale_bytes": 8192,
+        "bias_offset": 675971584,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.9.o",
+        "weight_offset": 675975680,
+        "weight_bytes": 2359296,
+        "scale_offset": 678334976,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 678341120,
+      "gate_up": {
+        "name": "layers.9.gate_up",
+        "weight_offset": 678344192,
+        "weight_bytes": 27525120,
+        "scale_offset": 705869312,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.9.down",
+        "weight_offset": 705940992,
+        "weight_bytes": 13762560,
+        "scale_offset": 719703552,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 10,
+      "attn_norm_offset": 719709696,
+      "qkv": {
+        "name": "layers.10.qkv",
+        "weight_offset": 719712768,
+        "weight_bytes": 3145728,
+        "scale_offset": 722858496,
+        "scale_bytes": 8192,
+        "bias_offset": 722866688,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.10.o",
+        "weight_offset": 722870784,
+        "weight_bytes": 2359296,
+        "scale_offset": 725230080,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 725236224,
+      "gate_up": {
+        "name": "layers.10.gate_up",
+        "weight_offset": 725239296,
+        "weight_bytes": 27525120,
+        "scale_offset": 752764416,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.10.down",
+        "weight_offset": 752836096,
+        "weight_bytes": 13762560,
+        "scale_offset": 766598656,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 11,
+      "attn_norm_offset": 766604800,
+      "qkv": {
+        "name": "layers.11.qkv",
+        "weight_offset": 766607872,
+        "weight_bytes": 3145728,
+        "scale_offset": 769753600,
+        "scale_bytes": 8192,
+        "bias_offset": 769761792,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.11.o",
+        "weight_offset": 769765888,
+        "weight_bytes": 2359296,
+        "scale_offset": 772125184,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 772131328,
+      "gate_up": {
+        "name": "layers.11.gate_up",
+        "weight_offset": 772134400,
+        "weight_bytes": 27525120,
+        "scale_offset": 799659520,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.11.down",
+        "weight_offset": 799731200,
+        "weight_bytes": 13762560,
+        "scale_offset": 813493760,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 12,
+      "attn_norm_offset": 813499904,
+      "qkv": {
+        "name": "layers.12.qkv",
+        "weight_offset": 813502976,
+        "weight_bytes": 3145728,
+        "scale_offset": 816648704,
+        "scale_bytes": 8192,
+        "bias_offset": 816656896,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.12.o",
+        "weight_offset": 816660992,
+        "weight_bytes": 2359296,
+        "scale_offset": 819020288,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 819026432,
+      "gate_up": {
+        "name": "layers.12.gate_up",
+        "weight_offset": 819029504,
+        "weight_bytes": 27525120,
+        "scale_offset": 846554624,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.12.down",
+        "weight_offset": 846626304,
+        "weight_bytes": 13762560,
+        "scale_offset": 860388864,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 13,
+      "attn_norm_offset": 860395008,
+      "qkv": {
+        "name": "layers.13.qkv",
+        "weight_offset": 860398080,
+        "weight_bytes": 3145728,
+        "scale_offset": 863543808,
+        "scale_bytes": 8192,
+        "bias_offset": 863552000,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.13.o",
+        "weight_offset": 863556096,
+        "weight_bytes": 2359296,
+        "scale_offset": 865915392,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 865921536,
+      "gate_up": {
+        "name": "layers.13.gate_up",
+        "weight_offset": 865924608,
+        "weight_bytes": 27525120,
+        "scale_offset": 893449728,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.13.down",
+        "weight_offset": 893521408,
+        "weight_bytes": 13762560,
+        "scale_offset": 907283968,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 14,
+      "attn_norm_offset": 907290112,
+      "qkv": {
+        "name": "layers.14.qkv",
+        "weight_offset": 907293184,
+        "weight_bytes": 3145728,
+        "scale_offset": 910438912,
+        "scale_bytes": 8192,
+        "bias_offset": 910447104,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.14.o",
+        "weight_offset": 910451200,
+        "weight_bytes": 2359296,
+        "scale_offset": 912810496,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 912816640,
+      "gate_up": {
+        "name": "layers.14.gate_up",
+        "weight_offset": 912819712,
+        "weight_bytes": 27525120,
+        "scale_offset": 940344832,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.14.down",
+        "weight_offset": 940416512,
+        "weight_bytes": 13762560,
+        "scale_offset": 954179072,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 15,
+      "attn_norm_offset": 954185216,
+      "qkv": {
+        "name": "layers.15.qkv",
+        "weight_offset": 954188288,
+        "weight_bytes": 3145728,
+        "scale_offset": 957334016,
+        "scale_bytes": 8192,
+        "bias_offset": 957342208,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.15.o",
+        "weight_offset": 957346304,
+        "weight_bytes": 2359296,
+        "scale_offset": 959705600,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 959711744,
+      "gate_up": {
+        "name": "layers.15.gate_up",
+        "weight_offset": 959714816,
+        "weight_bytes": 27525120,
+        "scale_offset": 987239936,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.15.down",
+        "weight_offset": 987311616,
+        "weight_bytes": 13762560,
+        "scale_offset": 1001074176,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 16,
+      "attn_norm_offset": 1001080320,
+      "qkv": {
+        "name": "layers.16.qkv",
+        "weight_offset": 1001083392,
+        "weight_bytes": 3145728,
+        "scale_offset": 1004229120,
+        "scale_bytes": 8192,
+        "bias_offset": 1004237312,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.16.o",
+        "weight_offset": 1004241408,
+        "weight_bytes": 2359296,
+        "scale_offset": 1006600704,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1006606848,
+      "gate_up": {
+        "name": "layers.16.gate_up",
+        "weight_offset": 1006609920,
+        "weight_bytes": 27525120,
+        "scale_offset": 1034135040,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.16.down",
+        "weight_offset": 1034206720,
+        "weight_bytes": 13762560,
+        "scale_offset": 1047969280,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 17,
+      "attn_norm_offset": 1047975424,
+      "qkv": {
+        "name": "layers.17.qkv",
+        "weight_offset": 1047978496,
+        "weight_bytes": 3145728,
+        "scale_offset": 1051124224,
+        "scale_bytes": 8192,
+        "bias_offset": 1051132416,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.17.o",
+        "weight_offset": 1051136512,
+        "weight_bytes": 2359296,
+        "scale_offset": 1053495808,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1053501952,
+      "gate_up": {
+        "name": "layers.17.gate_up",
+        "weight_offset": 1053505024,
+        "weight_bytes": 27525120,
+        "scale_offset": 1081030144,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.17.down",
+        "weight_offset": 1081101824,
+        "weight_bytes": 13762560,
+        "scale_offset": 1094864384,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 18,
+      "attn_norm_offset": 1094870528,
+      "qkv": {
+        "name": "layers.18.qkv",
+        "weight_offset": 1094873600,
+        "weight_bytes": 3145728,
+        "scale_offset": 1098019328,
+        "scale_bytes": 8192,
+        "bias_offset": 1098027520,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.18.o",
+        "weight_offset": 1098031616,
+        "weight_bytes": 2359296,
+        "scale_offset": 1100390912,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1100397056,
+      "gate_up": {
+        "name": "layers.18.gate_up",
+        "weight_offset": 1100400128,
+        "weight_bytes": 27525120,
+        "scale_offset": 1127925248,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.18.down",
+        "weight_offset": 1127996928,
+        "weight_bytes": 13762560,
+        "scale_offset": 1141759488,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 19,
+      "attn_norm_offset": 1141765632,
+      "qkv": {
+        "name": "layers.19.qkv",
+        "weight_offset": 1141768704,
+        "weight_bytes": 3145728,
+        "scale_offset": 1144914432,
+        "scale_bytes": 8192,
+        "bias_offset": 1144922624,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.19.o",
+        "weight_offset": 1144926720,
+        "weight_bytes": 2359296,
+        "scale_offset": 1147286016,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1147292160,
+      "gate_up": {
+        "name": "layers.19.gate_up",
+        "weight_offset": 1147295232,
+        "weight_bytes": 27525120,
+        "scale_offset": 1174820352,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.19.down",
+        "weight_offset": 1174892032,
+        "weight_bytes": 13762560,
+        "scale_offset": 1188654592,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 20,
+      "attn_norm_offset": 1188660736,
+      "qkv": {
+        "name": "layers.20.qkv",
+        "weight_offset": 1188663808,
+        "weight_bytes": 3145728,
+        "scale_offset": 1191809536,
+        "scale_bytes": 8192,
+        "bias_offset": 1191817728,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.20.o",
+        "weight_offset": 1191821824,
+        "weight_bytes": 2359296,
+        "scale_offset": 1194181120,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1194187264,
+      "gate_up": {
+        "name": "layers.20.gate_up",
+        "weight_offset": 1194190336,
+        "weight_bytes": 27525120,
+        "scale_offset": 1221715456,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.20.down",
+        "weight_offset": 1221787136,
+        "weight_bytes": 13762560,
+        "scale_offset": 1235549696,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 21,
+      "attn_norm_offset": 1235555840,
+      "qkv": {
+        "name": "layers.21.qkv",
+        "weight_offset": 1235558912,
+        "weight_bytes": 3145728,
+        "scale_offset": 1238704640,
+        "scale_bytes": 8192,
+        "bias_offset": 1238712832,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.21.o",
+        "weight_offset": 1238716928,
+        "weight_bytes": 2359296,
+        "scale_offset": 1241076224,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1241082368,
+      "gate_up": {
+        "name": "layers.21.gate_up",
+        "weight_offset": 1241085440,
+        "weight_bytes": 27525120,
+        "scale_offset": 1268610560,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.21.down",
+        "weight_offset": 1268682240,
+        "weight_bytes": 13762560,
+        "scale_offset": 1282444800,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 22,
+      "attn_norm_offset": 1282450944,
+      "qkv": {
+        "name": "layers.22.qkv",
+        "weight_offset": 1282454016,
+        "weight_bytes": 3145728,
+        "scale_offset": 1285599744,
+        "scale_bytes": 8192,
+        "bias_offset": 1285607936,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.22.o",
+        "weight_offset": 1285612032,
+        "weight_bytes": 2359296,
+        "scale_offset": 1287971328,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1287977472,
+      "gate_up": {
+        "name": "layers.22.gate_up",
+        "weight_offset": 1287980544,
+        "weight_bytes": 27525120,
+        "scale_offset": 1315505664,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.22.down",
+        "weight_offset": 1315577344,
+        "weight_bytes": 13762560,
+        "scale_offset": 1329339904,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 23,
+      "attn_norm_offset": 1329346048,
+      "qkv": {
+        "name": "layers.23.qkv",
+        "weight_offset": 1329349120,
+        "weight_bytes": 3145728,
+        "scale_offset": 1332494848,
+        "scale_bytes": 8192,
+        "bias_offset": 1332503040,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.23.o",
+        "weight_offset": 1332507136,
+        "weight_bytes": 2359296,
+        "scale_offset": 1334866432,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1334872576,
+      "gate_up": {
+        "name": "layers.23.gate_up",
+        "weight_offset": 1334875648,
+        "weight_bytes": 27525120,
+        "scale_offset": 1362400768,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.23.down",
+        "weight_offset": 1362472448,
+        "weight_bytes": 13762560,
+        "scale_offset": 1376235008,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 24,
+      "attn_norm_offset": 1376241152,
+      "qkv": {
+        "name": "layers.24.qkv",
+        "weight_offset": 1376244224,
+        "weight_bytes": 3145728,
+        "scale_offset": 1379389952,
+        "scale_bytes": 8192,
+        "bias_offset": 1379398144,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.24.o",
+        "weight_offset": 1379402240,
+        "weight_bytes": 2359296,
+        "scale_offset": 1381761536,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1381767680,
+      "gate_up": {
+        "name": "layers.24.gate_up",
+        "weight_offset": 1381770752,
+        "weight_bytes": 27525120,
+        "scale_offset": 1409295872,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.24.down",
+        "weight_offset": 1409367552,
+        "weight_bytes": 13762560,
+        "scale_offset": 1423130112,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 25,
+      "attn_norm_offset": 1423136256,
+      "qkv": {
+        "name": "layers.25.qkv",
+        "weight_offset": 1423139328,
+        "weight_bytes": 3145728,
+        "scale_offset": 1426285056,
+        "scale_bytes": 8192,
+        "bias_offset": 1426293248,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.25.o",
+        "weight_offset": 1426297344,
+        "weight_bytes": 2359296,
+        "scale_offset": 1428656640,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1428662784,
+      "gate_up": {
+        "name": "layers.25.gate_up",
+        "weight_offset": 1428665856,
+        "weight_bytes": 27525120,
+        "scale_offset": 1456190976,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.25.down",
+        "weight_offset": 1456262656,
+        "weight_bytes": 13762560,
+        "scale_offset": 1470025216,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 26,
+      "attn_norm_offset": 1470031360,
+      "qkv": {
+        "name": "layers.26.qkv",
+        "weight_offset": 1470034432,
+        "weight_bytes": 3145728,
+        "scale_offset": 1473180160,
+        "scale_bytes": 8192,
+        "bias_offset": 1473188352,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.26.o",
+        "weight_offset": 1473192448,
+        "weight_bytes": 2359296,
+        "scale_offset": 1475551744,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1475557888,
+      "gate_up": {
+        "name": "layers.26.gate_up",
+        "weight_offset": 1475560960,
+        "weight_bytes": 27525120,
+        "scale_offset": 1503086080,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.26.down",
+        "weight_offset": 1503157760,
+        "weight_bytes": 13762560,
+        "scale_offset": 1516920320,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    },
+    {
+      "layer": 27,
+      "attn_norm_offset": 1516926464,
+      "qkv": {
+        "name": "layers.27.qkv",
+        "weight_offset": 1516929536,
+        "weight_bytes": 3145728,
+        "scale_offset": 1520075264,
+        "scale_bytes": 8192,
+        "bias_offset": 1520083456,
+        "bias_bytes": 4096,
+        "rows": 2048,
+        "cols": 1536
+      },
+      "o": {
+        "name": "layers.27.o",
+        "weight_offset": 1520087552,
+        "weight_bytes": 2359296,
+        "scale_offset": 1522446848,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 1536
+      },
+      "ffn_norm_offset": 1522452992,
+      "gate_up": {
+        "name": "layers.27.gate_up",
+        "weight_offset": 1522456064,
+        "weight_bytes": 27525120,
+        "scale_offset": 1549981184,
+        "scale_bytes": 71680,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 17920,
+        "cols": 1536
+      },
+      "down": {
+        "name": "layers.27.down",
+        "weight_offset": 1550052864,
+        "weight_bytes": 13762560,
+        "scale_offset": 1563815424,
+        "scale_bytes": 6144,
+        "bias_offset": 4294967295,
+        "bias_bytes": 0,
+        "rows": 1536,
+        "cols": 8960
+      }
+    }
+  ],
+  "final_norm_offset": 1563821568
+}

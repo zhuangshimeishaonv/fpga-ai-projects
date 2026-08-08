@@ -1,0 +1,3 @@
+QUARTUS_VERSION = "25.1"
+DATE = "13:02:00  JULY 26, 2026"
+PROJECT_REVISION = "gpu_bridge_gate"

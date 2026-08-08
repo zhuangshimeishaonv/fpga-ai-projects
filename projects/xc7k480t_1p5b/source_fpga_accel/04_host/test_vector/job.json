@@ -1,0 +1,10 @@
+{
+  "tensor": "blocks.0.ffn.up.weight",
+  "weights_address": "0x00162000",
+  "input_address": "0x81000000",
+  "output_address": "0x85100000",
+  "rows": 384,
+  "cols": 128,
+  "input_file": "input_i8.bin",
+  "expected_file": "expected_i32.bin"
+}

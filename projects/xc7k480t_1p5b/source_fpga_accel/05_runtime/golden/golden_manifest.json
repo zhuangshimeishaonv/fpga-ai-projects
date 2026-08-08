@@ -1,0 +1,1006 @@
+{
+  "format": "tiny_llm_runtime_golden_v1",
+  "source_model_sha256": "aa0eb9ab8c9a195a94ddecc9cc05531e75779c5e07b6cb6c095ebd927cb63d21",
+  "numeric_contract": {
+    "mode": "int8",
+    "int8_int32": [
+      "linear inputs quantized with manifest calibrated per-tensor scale",
+      "linear and tied LM-head weights use exported per-output-channel INT8 values",
+      "linear dot products accumulate exactly in signed INT32"
+    ],
+    "float32": [
+      "INT32 linear outputs dequantized with input_scale * weight_scale",
+      "embedding row dequantization",
+      "RMSNorm and learned gamma",
+      "RoPE sin/cos rotation",
+      "causal attention scores, softmax, and weighted value sum",
+      "KV cache storage",
+      "SwiGLU (SiLU and multiply)",
+      "residual additions",
+      "final logits and sampling probabilities"
+    ],
+    "not_integer_only": true
+  },
+  "capture": "last prompt token before the first generated token, plus final KV caches",
+  "prompt_file": "prompt.json",
+  "vectors_file": "golden_vectors.npz",
+  "vectors_sha256": "5e765ac2ad6349c867329480417b6d6a9bc769a1fdcf65f07ff6bd83f4f55395",
+  "vector_count": 155,
+  "vectors": {
+    "embedding": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "final_layer_0_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_0_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_1_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_1_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_2_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_2_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_3_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_layer_3_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        24,
+        32
+      ]
+    },
+    "final_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "generated_tokens": {
+      "dtype": "int32",
+      "shape": [
+        24
+      ]
+    },
+    "layer_0_after_attn_residual": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_attention_probs": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_0_attention_scores": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_0_attn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_attn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_block_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_ffn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_ffn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_0_gate": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_0_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_0_q_rope": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        32
+      ]
+    },
+    "layer_0_swiglu": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_0_up": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_0_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_1_after_attn_residual": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_attention_probs": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_1_attention_scores": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_1_attn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_attn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_block_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_ffn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_ffn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_1_gate": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_1_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_1_q_rope": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        32
+      ]
+    },
+    "layer_1_swiglu": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_1_up": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_1_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_2_after_attn_residual": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_attention_probs": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_2_attention_scores": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_2_attn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_attn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_block_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_ffn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_ffn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_2_gate": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_2_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_2_q_rope": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        32
+      ]
+    },
+    "layer_2_swiglu": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_2_up": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_2_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_3_after_attn_residual": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_attention_probs": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_3_attention_scores": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16
+      ]
+    },
+    "layer_3_attn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_attn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_block_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_ffn_norm": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_ffn_out": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "layer_3_gate": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_3_key_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "layer_3_q_rope": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        32
+      ]
+    },
+    "layer_3_swiglu": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_3_up": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "layer_3_value_cache": {
+      "dtype": "float32",
+      "shape": [
+        4,
+        16,
+        32
+      ]
+    },
+    "linear_blocks_0_attn_proj_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_attn_proj_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_attn_proj_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_attn_proj_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_attn_qkv_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_attn_qkv_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_attn_qkv_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_attn_qkv_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_down_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_ffn_down_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_ffn_down_qinput": {
+      "dtype": "int8",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_down_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_ffn_gate_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_gate_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_gate_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_ffn_gate_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_up_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_up_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_0_ffn_up_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_0_ffn_up_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_attn_proj_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_attn_proj_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_attn_proj_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_attn_proj_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_attn_qkv_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_attn_qkv_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_attn_qkv_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_attn_qkv_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_down_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_ffn_down_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_ffn_down_qinput": {
+      "dtype": "int8",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_down_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_ffn_gate_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_gate_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_gate_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_ffn_gate_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_up_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_up_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_1_ffn_up_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_1_ffn_up_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_attn_proj_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_attn_proj_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_attn_proj_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_attn_proj_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_attn_qkv_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_attn_qkv_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_attn_qkv_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_attn_qkv_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_down_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_ffn_down_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_ffn_down_qinput": {
+      "dtype": "int8",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_down_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_ffn_gate_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_gate_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_gate_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_ffn_gate_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_up_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_up_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_2_ffn_up_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_2_ffn_up_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_attn_proj_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_attn_proj_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_attn_proj_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_attn_proj_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_attn_qkv_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_attn_qkv_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_attn_qkv_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_attn_qkv_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_down_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_ffn_down_output": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_ffn_down_qinput": {
+      "dtype": "int8",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_down_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_ffn_gate_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_gate_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_gate_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_ffn_gate_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_up_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_up_output": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_blocks_3_ffn_up_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_blocks_3_ffn_up_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        384
+      ]
+    },
+    "linear_lm_head_accumulator": {
+      "dtype": "int32",
+      "shape": [
+        2048
+      ]
+    },
+    "linear_lm_head_output": {
+      "dtype": "float32",
+      "shape": [
+        2048
+      ]
+    },
+    "linear_lm_head_qinput": {
+      "dtype": "int8",
+      "shape": [
+        128
+      ]
+    },
+    "linear_lm_head_weight_scales": {
+      "dtype": "float32",
+      "shape": [
+        2048
+      ]
+    },
+    "logits": {
+      "dtype": "float32",
+      "shape": [
+        2048
+      ]
+    },
+    "new_tokens": {
+      "dtype": "int32",
+      "shape": [
+        8
+      ]
+    },
+    "prompt_tokens": {
+      "dtype": "int32",
+      "shape": [
+        16
+      ]
+    },
+    "step_logits": {
+      "dtype": "float32",
+      "shape": [
+        8,
+        2048
+      ]
+    }
+  }
+}

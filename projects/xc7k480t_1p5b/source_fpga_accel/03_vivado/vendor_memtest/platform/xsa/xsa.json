@@ -1,0 +1,94 @@
+{
+    "versionMajor": "0",
+    "versionMinor": "0",
+    "usesPR": "false",
+    "platformState": "pre_synth",
+    "topModuleName": "top_wrapper",
+    "acceleratorBinaryFormat": "xclbin2",
+    "acceleratorBinaryContent": "bitstream",
+    "validAcceleratorBinaryContentValues": "dcp,bitstream",
+    "dcpFunctionStripped": "false",
+    "dcpEncrypted": "false",
+    "defaultOutputType": "hw_export",
+    "designIntent": {
+        "dataCenter": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "embedded": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "externalHost": {
+            "value": "false",
+            "explicit": "false"
+        },
+        "serverManaged": {
+            "value": "false",
+            "explicit": "false"
+        }
+    },
+    "devices": [
+        {
+            "name": "fpga0",
+            "type": "8",
+            "fpgaPart": "kintex7:xc7k480t:ffg1156:-2",
+            "part": {
+                "name": "xc7k480tffg1156-2",
+                "architecture": "kintex7",
+                "device": "xc7k480t",
+                "package": "ffg1156",
+                "speedGrade": "-2"
+            },
+            "core": {
+                "name": "OCL_REGION_0",
+                "type": "clc_region",
+                "numComputeUnits": "60",
+                "availableResources": {
+                    "bramCount": "890",
+                    "dspCount": "1917",
+                    "lutCount": "228961",
+                    "registerCount": "526586"
+                }
+            }
+        }
+    ],
+    "files": [
+        {
+            "name": "top_wrapper.bit",
+            "type": "FULL_BIT"
+        },
+        {
+            "name": "top_wrapper.mmi",
+            "type": "MMI"
+        }
+    ],
+    "vendor": "xilinx",
+    "description": "Vivado generated Hardware Platform",
+    "uniqueName": "xilinx:::0.0",
+    "fpgaPart": "kintex7",
+    "fpgaDevice": "xc7k480t",
+    "unifiedPlatform": "true",
+    "expandablePlatform": "false",
+    "hardware": "true",
+    "softwareEmulation": "true",
+    "hardwareEmulation": "false",
+    "hardwareEmuPlatform": "false",
+    "usesNIFD": "false",
+    "generatedName": "Vivado",
+    "generatedVersion": "2022.1.2",
+    "generatedChangeList": "3605665",
+    "generatedIpChangeList": "3603185",
+    "generatedTimestamp": "Wed May 15 04:55:21 2024",
+    "idCode": "03751093",
+    "designIDs": {
+        "designID": "2127217209"
+    },
+    "resources": [
+        {
+            "type": "REG",
+            "count": "526586"
+        }
+    ]
+}
+

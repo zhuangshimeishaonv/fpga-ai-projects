@@ -1,0 +1,72 @@
+DE1-SoC live PL CIR/PDP acceptance
+Date: 2026-07-31
+
+Purpose
+-------
+Prove that the displayed CIR/PDP is derived from coefficient records read
+from the FPGA snapshot RAM, rather than from an offline MATLAB image/table.
+
+Build identity
+--------------
+SOF SHA-256:
+7012323742B377BA702C4A79B83247EF309C769C11A27E9373EBFD6BC56AE24A
+
+Bare-metal runtime SHA-256:
+764E43EE8026DE91730F1E0E1DBB083AA70835FEB083A343C86452346723C88D
+
+Runtime reproducibility:
+- text 32692 bytes
+- rodata 120840 bytes
+- data 36 bytes
+- bss 140 bytes
+- final allocated address 0x0682586C, below the 0x06840000 load limit
+- no LDRD or STRD instruction in the disassembly
+
+RTL and timing gates
+--------------------
+- Convolver, ADC, model-engine, and DMA/snapshot/readback simulations pass.
+- Slow 1100 mV 85 C standard release corner:
+  setup slack +0.015 ns, setup TNS 0, hold violations 0,
+  setup violations 0, unconstrained paths 0.
+- Resources: 15,910/32,070 ALMs, 32,405 registers,
+  1,306,432 memory bits, 239/397 RAM blocks, 64/87 DSP blocks.
+
+Live-data proof
+---------------
+1. Accelerator CSR word 25 reports 0x52444231 (RDB1).
+2. The runtime reads all 41 snapshots x 80 paths through CSR words 23/24 and
+   calculates coefficient power and the CIR/PDP pixels at runtime.
+3. Baseline page-1 framebuffer SHA-256:
+   641675C175EB1389DFD3C1A7168C99FB27A70D31E8D5FCA986ABA9E7ADCAD8C3
+4. UDP injected snapshot 0, path 79, delay 150, real 32767, imag 0 into the
+   real PL snapshot store and committed the bank.
+5. Injected page-1 framebuffer SHA-256:
+   1133D66BC1D74667B95A37159A3CECE50934F7E3446603CEF12975A647810E56
+6. Exactly 50 pixels changed. The bounding box was x=438..442, y=430..439.
+   Delay 150 maps theoretically to x=28+150*549/200=439, matching the
+   measured change.
+7. UDP restore succeeded. Independent AHB MEM-AP readback then reported:
+   delay=00000000 coeff=00000000 capability=52444231.
+
+Post-recovery live gates
+------------------------
+An oversized Cortex/OpenOCD framebuffer dump stranded the CoreSight DTR.
+The HPS was cold-reset through RSTMGR_CTRL, then the verified DDR Stage0 and
+runtime were reloaded. FPGA configuration was retained.
+
+- Stage0 DDR/bridge gate: PASS
+- Runtime CPU exception gate: PASS
+- heartbeat: 1341 -> 2147 over the five-second audit
+- ADC samples: 63457 -> 104805
+- VGA frames: 472 -> 780
+- UDP live-PL restore command: PASS
+- later MEM-AP heartbeat: 8495
+- remote host ping 192.168.10.2: 3 sent, 3 received, 0 lost
+
+Truth boundary
+--------------
+The visualization now uses live records from the board's PL snapshot RAM.
+The initial 41x80 records loaded into that RAM are the deterministic
+MATLAB-derived golden H/D dataset. The complete original stochastic channel
+model has not yet been fully translated into PL microcode, so this evidence
+must not be described as proof of full live H/D model generation.

@@ -1,0 +1,65 @@
+diff --git a/arch/arm/dts/socfpga_cyclone5_de1_soc.dts b/arch/arm/dts/socfpga_cyclone5_de1_soc.dts
+index 05da0fc..07b475c 100644
+--- a/arch/arm/dts/socfpga_cyclone5_de1_soc.dts
++++ b/arch/arm/dts/socfpga_cyclone5_de1_soc.dts
+@@ -10,14 +10,19 @@
+ 	compatible = "altr,socfpga-cyclone5", "altr,socfpga";
+ 
+ 	chosen {
+-		bootargs = "console=ttyS0,115200";
+-		stdout-path = "serial0:115200n8";
++		stdout-path = "serial0";
+ 	};
+ 
+ 	aliases {
++		serial0 = &null_console;
+ 		ethernet0 = &gmac1;
+ 		udc0 = &usb1;
+ 	};
+ 
++	null_console: null-console {
++		compatible = "nulldev-serial";
++		u-boot,dm-pre-reloc;
++	};
++
+ 	memory {
+ 		name = "memory";
+ 		device_type = "memory";
+@@ -71,6 +76,7 @@
+ 
+&mmc0 {
+	status = "okay";
++	broken-cd;
+	u-boot,dm-pre-reloc;
+};
+diff --git a/arch/arm/Kconfig b/arch/arm/Kconfig
+index 67bc85e..e9231a0 100644
+--- a/arch/arm/Kconfig
++++ b/arch/arm/Kconfig
+@@ -904,7 +904,6 @@ config ARCH_SOCFPGA
+ 	select SPL_SERIAL_SUPPORT
+ 	select SPL_SYSRESET
+ 	select SPL_WATCHDOG_SUPPORT
+-	select HW_WATCHDOG if TARGET_SOCFPGA_GEN5 || TARGET_SOCFPGA_ARRIA10
+ 	select SUPPORT_SPL
+ 	select SYS_NS16550
+ 	select SYS_THUMB_BUILD if TARGET_SOCFPGA_GEN5 || TARGET_SOCFPGA_ARRIA10
+diff --git a/arch/arm/mach-socfpga/scan_manager.c b/arch/arm/mach-socfpga/scan_manager.c
+index 0c927e0..2f91e8e 100644
+--- a/arch/arm/mach-socfpga/scan_manager.c
++++ b/arch/arm/mach-socfpga/scan_manager.c
+@@ -199,8 +199,13 @@ int scan_mgr_configure_iocsr(void)
+ 	int status = 0;
+ 
+ 	/* configure the IOCSR through scan chain */
+ 	status |= scan_mgr_io_scan_chain_prg(0);
+-	status |= scan_mgr_io_scan_chain_prg(1);
++	/*
++	 * Chain 1 owns the SD/MMC, NAND and QSPI HPS banks.  In an SD BootROM
++	 * path those pads are already configured and proven operational.
++	 * Preserve the BootROM state: rewriting this chain from the Quartus
++	 * 25.1 handoff makes the fitted DE1-SoC card stop answering commands.
++	 */
+ 	status |= scan_mgr_io_scan_chain_prg(2);
+ 	status |= scan_mgr_io_scan_chain_prg(3);
+ 	return status;

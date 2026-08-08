@@ -1,0 +1,51 @@
+{
+  "format": "xc7k480t_qwen29_2g_target_v1",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model": {
+    "vocab_size": 151936,
+    "hidden_size": 1536,
+    "intermediate_size": 8960,
+    "num_hidden_layers": 29,
+    "num_attention_heads": 12,
+    "num_key_value_heads": 2,
+    "head_dim": 128,
+    "hardware_context": 4096,
+    "training_context": 512,
+    "tie_word_embeddings": true
+  },
+  "quantization": {
+    "matrix_weights": "int8_symmetric_per_output",
+    "embedding_weights": "int8_symmetric_per_row",
+    "scale_record_bytes": 4,
+    "scale_storage": "uint32_q0.24",
+    "scale_value_bits": 19,
+    "activation": "q14.10",
+    "attention_score": "q14.8_signed_22bit",
+    "accumulator": "int32"
+  },
+  "ddr": {
+    "base": "0x00000000",
+    "size": "0x80000000",
+    "regions": [
+      {"name": "metadata", "base": "0x00000000", "size": "0x01000000"},
+      {"name": "model", "base": "0x01000000", "size": "0x60000000"},
+      {"name": "kv_cache", "base": "0x61000000", "size": "0x0f000000"},
+      {"name": "activations", "base": "0x70000000", "size": "0x09000000"},
+      {"name": "command_results", "base": "0x79000000", "size": "0x01000000"},
+      {"name": "staging", "base": "0x7a000000", "size": "0x06000000"}
+    ]
+  },
+  "training": {
+    "dataset": "local_bilingual_basic_v1",
+    "dataset_dir": "E:\\accelerator\\qwen29\\dataset\\bilingual-basic",
+    "model_path": "E:\\accelerator\\qwen29\\model",
+    "output": "E:\\accelerator\\qwen29\\lora",
+    "max_samples": 2693,
+    "epochs": 1,
+    "micro_batch_size": 1,
+    "gradient_accumulation": 16,
+    "learning_rate": 0.0001,
+    "lora_rank": 16,
+    "lora_alpha": 32
+  }
+}

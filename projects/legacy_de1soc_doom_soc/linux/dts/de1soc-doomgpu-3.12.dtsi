@@ -1,0 +1,19 @@
+// SPDX-License-Identifier: (GPL-2.0 OR BSD-2-Clause)
+/*
+ * Conservative Linux 3.12 static include.
+ *
+ * Add cma=64M to bootargs. Some vendor 3.12 trees predate reliable
+ * reserved-memory/shared-dma-pool device attachment, so this version relies
+ * on the global CMA command-line reservation used by dma_alloc_coherent().
+ */
+
+&soc {
+	doomgpu: doomgpu@ff230000 {
+		compatible = "codex,de1soc-doomgpu-1.0";
+		reg = <0xff230000 0x00001000>;
+		interrupt-parent = <&intc>;
+		/* GIC SPI 72 = <GIC_SPI 40 IRQ_TYPE_LEVEL_HIGH>. */
+		interrupts = <0 40 4>;
+		status = "okay";
+	};
+};

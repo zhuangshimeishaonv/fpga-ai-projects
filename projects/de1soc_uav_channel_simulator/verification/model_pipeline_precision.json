@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "gate_db": -80.0,
+  "reports": [
+    {
+      "plane": "k_db",
+      "scale": 815699.2648219966,
+      "nmse_db": -126.9146133446403,
+      "max_abs_error": 1.2071246601408347e-05
+    },
+    {
+      "plane": "delay_spread",
+      "scale": 2700935.375433416,
+      "nmse_db": -126.9573005869164,
+      "max_abs_error": 7.2726447806203964e-06
+    },
+    {
+      "plane": "angle_variance",
+      "scale": 124384.85611171735,
+      "nmse_db": -126.89583052230583,
+      "max_abs_error": 9.134383253694978e-05
+    },
+    {
+      "plane": "altitude",
+      "scale": 1636726.0284708422,
+      "nmse_db": -144.26949869109532
+    }
+  ]
+}

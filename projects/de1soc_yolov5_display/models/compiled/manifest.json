@@ -1,0 +1,2701 @@
+{
+  "model": "E:\\FPGA_Projects\\de1soc_yolov5_display\\models\\yolov5n.onnx",
+  "package": "E:\\FPGA_Projects\\de1soc_yolov5_display\\models\\compiled\\yolov5n_int8.bin",
+  "package_bytes": 2607103,
+  "arena_bytes": 1333952,
+  "layers": 85,
+  "tensors": 86,
+  "detect_tensors": [
+    "/model.24/m.0/Conv_output_0",
+    "/model.24/m.1/Conv_output_0",
+    "/model.24/m.2/Conv_output_0"
+  ],
+  "detect_tensor_ids": [
+    83,
+    84,
+    85
+  ],
+  "operator_counts": {
+    "1": 60,
+    "2": 7,
+    "3": 13,
+    "4": 2,
+    "5": 3
+  },
+  "input_offset": 0,
+  "display_offset": 76800,
+  "tensor_table": [
+    {
+      "id": 0,
+      "name": "images",
+      "shape": [
+        1,
+        3,
+        160,
+        160
+      ],
+      "scale": 0.007874015748031496,
+      "address": 134217728,
+      "bytes": 76800
+    },
+    {
+      "id": 1,
+      "name": "/model.0/act/Mul_output_0",
+      "shape": [
+        1,
+        16,
+        80,
+        80
+      ],
+      "scale": 0.219256468645231,
+      "address": 134294528,
+      "bytes": 102400
+    },
+    {
+      "id": 2,
+      "name": "/model.1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        40,
+        40
+      ],
+      "scale": 0.6148079699418676,
+      "address": 134396928,
+      "bytes": 51200
+    },
+    {
+      "id": 3,
+      "name": "/model.2/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        16,
+        40,
+        40
+      ],
+      "scale": 0.14326986177699771,
+      "address": 134448128,
+      "bytes": 25600
+    },
+    {
+      "id": 4,
+      "name": "/model.2/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        16,
+        40,
+        40
+      ],
+      "scale": 0.10843890482985129,
+      "address": 134473728,
+      "bytes": 25600
+    },
+    {
+      "id": 5,
+      "name": "/model.2/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        16,
+        40,
+        40
+      ],
+      "scale": 0.13866830059862512,
+      "address": 134499328,
+      "bytes": 25600
+    },
+    {
+      "id": 6,
+      "name": "/model.2/m/m.0/Add_output_0",
+      "shape": [
+        1,
+        16,
+        40,
+        40
+      ],
+      "scale": 0.16284242765171322,
+      "address": 134524928,
+      "bytes": 25600
+    },
+    {
+      "id": 7,
+      "name": "/model.2/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        16,
+        40,
+        40
+      ],
+      "scale": 0.18036109443724624,
+      "address": 134550528,
+      "bytes": 25600
+    },
+    {
+      "id": 8,
+      "name": "/model.2/Concat_output_0",
+      "shape": [
+        1,
+        32,
+        40,
+        40
+      ],
+      "scale": 0.18036109443724624,
+      "address": 134576128,
+      "bytes": 51200
+    },
+    {
+      "id": 9,
+      "name": "/model.2/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        40,
+        40
+      ],
+      "scale": 0.08768457878293015,
+      "address": 134627328,
+      "bytes": 51200
+    },
+    {
+      "id": 10,
+      "name": "/model.3/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.04954388761144923,
+      "address": 134678528,
+      "bytes": 25600
+    },
+    {
+      "id": 11,
+      "name": "/model.4/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.019381455549104944,
+      "address": 134704128,
+      "bytes": 12800
+    },
+    {
+      "id": 12,
+      "name": "/model.4/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.03378234698077825,
+      "address": 134716928,
+      "bytes": 12800
+    },
+    {
+      "id": 13,
+      "name": "/model.4/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.032714363158218504,
+      "address": 134729728,
+      "bytes": 12800
+    },
+    {
+      "id": 14,
+      "name": "/model.4/m/m.0/Add_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.045998355535071665,
+      "address": 134742528,
+      "bytes": 12800
+    },
+    {
+      "id": 15,
+      "name": "/model.4/m/m.1/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.02568897487610344,
+      "address": 134755328,
+      "bytes": 12800
+    },
+    {
+      "id": 16,
+      "name": "/model.4/m/m.1/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.04766088020144485,
+      "address": 134768128,
+      "bytes": 12800
+    },
+    {
+      "id": 17,
+      "name": "/model.4/m/m.1/Add_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.06058151139987735,
+      "address": 134780928,
+      "bytes": 12800
+    },
+    {
+      "id": 18,
+      "name": "/model.4/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.04689336010790247,
+      "address": 134793728,
+      "bytes": 12800
+    },
+    {
+      "id": 19,
+      "name": "/model.4/Concat_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.06058151139987735,
+      "address": 134806528,
+      "bytes": 25600
+    },
+    {
+      "id": 20,
+      "name": "/model.4/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.030352791463296246,
+      "address": 134832128,
+      "bytes": 25600
+    },
+    {
+      "id": 21,
+      "name": "/model.5/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.03193330013845849,
+      "address": 134857728,
+      "bytes": 12800
+    },
+    {
+      "id": 22,
+      "name": "/model.6/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.010284596540796475,
+      "address": 134870528,
+      "bytes": 6400
+    },
+    {
+      "id": 23,
+      "name": "/model.6/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.06863359766682302,
+      "address": 134876928,
+      "bytes": 6400
+    },
+    {
+      "id": 24,
+      "name": "/model.6/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.025197329483632968,
+      "address": 134883328,
+      "bytes": 6400
+    },
+    {
+      "id": 25,
+      "name": "/model.6/m/m.0/Add_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.026342957038579026,
+      "address": 134889728,
+      "bytes": 6400
+    },
+    {
+      "id": 26,
+      "name": "/model.6/m/m.1/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.0505323259849248,
+      "address": 134896128,
+      "bytes": 6400
+    },
+    {
+      "id": 27,
+      "name": "/model.6/m/m.1/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.04003953182791162,
+      "address": 134902528,
+      "bytes": 6400
+    },
+    {
+      "id": 28,
+      "name": "/model.6/m/m.1/Add_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.04124356442549097,
+      "address": 134908928,
+      "bytes": 6400
+    },
+    {
+      "id": 29,
+      "name": "/model.6/m/m.2/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.045354595334511104,
+      "address": 134915328,
+      "bytes": 6400
+    },
+    {
+      "id": 30,
+      "name": "/model.6/m/m.2/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.05978181793933778,
+      "address": 134921728,
+      "bytes": 6400
+    },
+    {
+      "id": 31,
+      "name": "/model.6/m/m.2/Add_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.05605326675054595,
+      "address": 134928128,
+      "bytes": 6400
+    },
+    {
+      "id": 32,
+      "name": "/model.6/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.04247375548355223,
+      "address": 134934528,
+      "bytes": 6400
+    },
+    {
+      "id": 33,
+      "name": "/model.6/Concat_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.05605326675054595,
+      "address": 134940928,
+      "bytes": 12800
+    },
+    {
+      "id": 34,
+      "name": "/model.6/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.05035391004066768,
+      "address": 134953728,
+      "bytes": 12800
+    },
+    {
+      "id": 35,
+      "name": "/model.7/act/Mul_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.03989180617445097,
+      "address": 134966528,
+      "bytes": 6400
+    },
+    {
+      "id": 36,
+      "name": "/model.8/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.015284555164847786,
+      "address": 134972928,
+      "bytes": 3200
+    },
+    {
+      "id": 37,
+      "name": "/model.8/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.057293775513416204,
+      "address": 134976128,
+      "bytes": 3200
+    },
+    {
+      "id": 38,
+      "name": "/model.8/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.04121722949771431,
+      "address": 134979328,
+      "bytes": 3200
+    },
+    {
+      "id": 39,
+      "name": "/model.8/m/m.0/Add_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.040616148100124566,
+      "address": 134982528,
+      "bytes": 3200
+    },
+    {
+      "id": 40,
+      "name": "/model.8/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.04904686184379998,
+      "address": 134985728,
+      "bytes": 3200
+    },
+    {
+      "id": 41,
+      "name": "/model.8/Concat_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.04904686184379998,
+      "address": 134988928,
+      "bytes": 6400
+    },
+    {
+      "id": 42,
+      "name": "/model.8/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.02966984425942729,
+      "address": 134995328,
+      "bytes": 6400
+    },
+    {
+      "id": 43,
+      "name": "/model.9/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03389345754788616,
+      "address": 135001728,
+      "bytes": 3200
+    },
+    {
+      "id": 44,
+      "name": "/model.9/m/MaxPool_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03389345754788616,
+      "address": 135004928,
+      "bytes": 3200
+    },
+    {
+      "id": 45,
+      "name": "/model.9/m_1/MaxPool_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03389345754788616,
+      "address": 135008128,
+      "bytes": 3200
+    },
+    {
+      "id": 46,
+      "name": "/model.9/m_2/MaxPool_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03389345754788616,
+      "address": 135011328,
+      "bytes": 3200
+    },
+    {
+      "id": 47,
+      "name": "/model.9/Concat_output_0",
+      "shape": [
+        1,
+        512,
+        5,
+        5
+      ],
+      "scale": 0.03389345754788616,
+      "address": 135014528,
+      "bytes": 12800
+    },
+    {
+      "id": 48,
+      "name": "/model.9/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.014127640273627333,
+      "address": 135027328,
+      "bytes": 6400
+    },
+    {
+      "id": 49,
+      "name": "/model.10/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.0186425194026917,
+      "address": 135033728,
+      "bytes": 3200
+    },
+    {
+      "id": 50,
+      "name": "/model.11/Resize_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.0186425194026917,
+      "address": 135036928,
+      "bytes": 12800
+    },
+    {
+      "id": 51,
+      "name": "/model.12/Concat_output_0",
+      "shape": [
+        1,
+        256,
+        10,
+        10
+      ],
+      "scale": 0.05035391004066768,
+      "address": 135049728,
+      "bytes": 25600
+    },
+    {
+      "id": 52,
+      "name": "/model.13/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.022155780491866464,
+      "address": 135075328,
+      "bytes": 6400
+    },
+    {
+      "id": 53,
+      "name": "/model.13/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.035439814169575846,
+      "address": 135081728,
+      "bytes": 6400
+    },
+    {
+      "id": 54,
+      "name": "/model.13/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.035499861859899805,
+      "address": 135088128,
+      "bytes": 6400
+    },
+    {
+      "id": 55,
+      "name": "/model.13/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.021558823547964023,
+      "address": 135094528,
+      "bytes": 6400
+    },
+    {
+      "id": 56,
+      "name": "/model.13/Concat_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.035499861859899805,
+      "address": 135100928,
+      "bytes": 12800
+    },
+    {
+      "id": 57,
+      "name": "/model.13/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.034437543763889106,
+      "address": 135113728,
+      "bytes": 12800
+    },
+    {
+      "id": 58,
+      "name": "/model.14/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.03024166400038351,
+      "address": 135126528,
+      "bytes": 6400
+    },
+    {
+      "id": 59,
+      "name": "/model.15/Resize_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.03024166400038351,
+      "address": 135132928,
+      "bytes": 25600
+    },
+    {
+      "id": 60,
+      "name": "/model.16/Concat_output_0",
+      "shape": [
+        1,
+        128,
+        20,
+        20
+      ],
+      "scale": 0.030352791463296246,
+      "address": 135158528,
+      "bytes": 51200
+    },
+    {
+      "id": 61,
+      "name": "/model.17/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.020341482688122848,
+      "address": 135209728,
+      "bytes": 12800
+    },
+    {
+      "id": 62,
+      "name": "/model.17/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.024954240153154988,
+      "address": 135222528,
+      "bytes": 12800
+    },
+    {
+      "id": 63,
+      "name": "/model.17/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.04677677905465674,
+      "address": 135235328,
+      "bytes": 12800
+    },
+    {
+      "id": 64,
+      "name": "/model.17/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        32,
+        20,
+        20
+      ],
+      "scale": 0.028897475069902076,
+      "address": 135248128,
+      "bytes": 12800
+    },
+    {
+      "id": 65,
+      "name": "/model.17/Concat_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.04677677905465674,
+      "address": 135260928,
+      "bytes": 25600
+    },
+    {
+      "id": 66,
+      "name": "/model.17/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        20,
+        20
+      ],
+      "scale": 0.13148072009950174,
+      "address": 135286528,
+      "bytes": 25600
+    },
+    {
+      "id": 67,
+      "name": "/model.18/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.034812987320066435,
+      "address": 135312128,
+      "bytes": 6400
+    },
+    {
+      "id": 68,
+      "name": "/model.19/Concat_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.034812987320066435,
+      "address": 135318528,
+      "bytes": 12800
+    },
+    {
+      "id": 69,
+      "name": "/model.20/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.0294194503093329,
+      "address": 135331328,
+      "bytes": 6400
+    },
+    {
+      "id": 70,
+      "name": "/model.20/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.02761203473008524,
+      "address": 135337728,
+      "bytes": 6400
+    },
+    {
+      "id": 71,
+      "name": "/model.20/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.037596946626197635,
+      "address": 135344128,
+      "bytes": 6400
+    },
+    {
+      "id": 72,
+      "name": "/model.20/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        64,
+        10,
+        10
+      ],
+      "scale": 0.030499888217355324,
+      "address": 135350528,
+      "bytes": 6400
+    },
+    {
+      "id": 73,
+      "name": "/model.20/Concat_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.037596946626197635,
+      "address": 135356928,
+      "bytes": 12800
+    },
+    {
+      "id": 74,
+      "name": "/model.20/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        10,
+        10
+      ],
+      "scale": 0.12845389298566684,
+      "address": 135369728,
+      "bytes": 12800
+    },
+    {
+      "id": 75,
+      "name": "/model.21/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.038946268126720515,
+      "address": 135382528,
+      "bytes": 3200
+    },
+    {
+      "id": 76,
+      "name": "/model.22/Concat_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.038946268126720515,
+      "address": 135385728,
+      "bytes": 6400
+    },
+    {
+      "id": 77,
+      "name": "/model.23/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03873749980776329,
+      "address": 135392128,
+      "bytes": 3200
+    },
+    {
+      "id": 78,
+      "name": "/model.23/m/m.0/cv1/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03386397624579002,
+      "address": 135395328,
+      "bytes": 3200
+    },
+    {
+      "id": 79,
+      "name": "/model.23/m/m.0/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.052758457153800904,
+      "address": 135398528,
+      "bytes": 3200
+    },
+    {
+      "id": 80,
+      "name": "/model.23/cv2/act/Mul_output_0",
+      "shape": [
+        1,
+        128,
+        5,
+        5
+      ],
+      "scale": 0.03299119153360682,
+      "address": 135401728,
+      "bytes": 3200
+    },
+    {
+      "id": 81,
+      "name": "/model.23/Concat_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.052758457153800904,
+      "address": 135404928,
+      "bytes": 6400
+    },
+    {
+      "id": 82,
+      "name": "/model.23/cv3/act/Mul_output_0",
+      "shape": [
+        1,
+        256,
+        5,
+        5
+      ],
+      "scale": 0.07391952154204601,
+      "address": 135411328,
+      "bytes": 6400
+    },
+    {
+      "id": 83,
+      "name": "/model.24/m.0/Conv_output_0",
+      "shape": [
+        1,
+        255,
+        20,
+        20
+      ],
+      "scale": 0.12885251383143148,
+      "address": 135417728,
+      "bytes": 102000
+    },
+    {
+      "id": 84,
+      "name": "/model.24/m.1/Conv_output_0",
+      "shape": [
+        1,
+        255,
+        10,
+        10
+      ],
+      "scale": 0.10162755260317344,
+      "address": 135519744,
+      "bytes": 25500
+    },
+    {
+      "id": 85,
+      "name": "/model.24/m.2/Conv_output_0",
+      "shape": [
+        1,
+        255,
+        5,
+        5
+      ],
+      "scale": 0.09686717836875615,
+      "address": 135545280,
+      "bytes": 6375
+    }
+  ],
+  "layer_table": [
+    {
+      "index": 0,
+      "name": "/model.0/conv/Conv",
+      "op": 1,
+      "inputs": [
+        0
+      ],
+      "output": 1,
+      "kernel": 6,
+      "stride": 2,
+      "pad": 2,
+      "flags": 1,
+      "weight_offset": 691200,
+      "bias_offset": 692928,
+      "mult_offset": 692992,
+      "shift_offset": 693056,
+      "lut_offset": 693120
+    },
+    {
+      "index": 1,
+      "name": "/model.1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        1
+      ],
+      "output": 2,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 693376,
+      "bias_offset": 697984,
+      "mult_offset": 698112,
+      "shift_offset": 698176,
+      "lut_offset": 698240
+    },
+    {
+      "index": 2,
+      "name": "/model.2/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        2
+      ],
+      "output": 3,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 698496,
+      "bias_offset": 699008,
+      "mult_offset": 699072,
+      "shift_offset": 699136,
+      "lut_offset": 699200
+    },
+    {
+      "index": 3,
+      "name": "/model.2/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        3
+      ],
+      "output": 4,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 699456,
+      "bias_offset": 699712,
+      "mult_offset": 699776,
+      "shift_offset": 699840,
+      "lut_offset": 699904
+    },
+    {
+      "index": 4,
+      "name": "/model.2/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        4
+      ],
+      "output": 5,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 700160,
+      "bias_offset": 702464,
+      "mult_offset": 702528,
+      "shift_offset": 702592,
+      "lut_offset": 702656
+    },
+    {
+      "index": 5,
+      "name": "/model.2/m/m.0/Add",
+      "op": 2,
+      "inputs": [
+        3,
+        5
+      ],
+      "output": 6,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 6,
+      "name": "/model.2/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        2
+      ],
+      "output": 7,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 702912,
+      "bias_offset": 703424,
+      "mult_offset": 703488,
+      "shift_offset": 703552,
+      "lut_offset": 703616
+    },
+    {
+      "index": 7,
+      "name": "/model.2/Concat",
+      "op": 3,
+      "inputs": [
+        6,
+        7
+      ],
+      "output": 8,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 8,
+      "name": "/model.2/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        8
+      ],
+      "output": 9,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 703872,
+      "bias_offset": 704896,
+      "mult_offset": 705024,
+      "shift_offset": 705088,
+      "lut_offset": 705152
+    },
+    {
+      "index": 9,
+      "name": "/model.3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        9
+      ],
+      "output": 10,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 705408,
+      "bias_offset": 723840,
+      "mult_offset": 724096,
+      "shift_offset": 724224,
+      "lut_offset": 724288
+    },
+    {
+      "index": 10,
+      "name": "/model.4/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        10
+      ],
+      "output": 11,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 724544,
+      "bias_offset": 726592,
+      "mult_offset": 726720,
+      "shift_offset": 726784,
+      "lut_offset": 726848
+    },
+    {
+      "index": 11,
+      "name": "/model.4/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        11
+      ],
+      "output": 12,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 727104,
+      "bias_offset": 728128,
+      "mult_offset": 728256,
+      "shift_offset": 728320,
+      "lut_offset": 728384
+    },
+    {
+      "index": 12,
+      "name": "/model.4/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        12
+      ],
+      "output": 13,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 728640,
+      "bias_offset": 737856,
+      "mult_offset": 737984,
+      "shift_offset": 738048,
+      "lut_offset": 738112
+    },
+    {
+      "index": 13,
+      "name": "/model.4/m/m.0/Add",
+      "op": 2,
+      "inputs": [
+        11,
+        13
+      ],
+      "output": 14,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 14,
+      "name": "/model.4/m/m.1/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        14
+      ],
+      "output": 15,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 738368,
+      "bias_offset": 739392,
+      "mult_offset": 739520,
+      "shift_offset": 739584,
+      "lut_offset": 739648
+    },
+    {
+      "index": 15,
+      "name": "/model.4/m/m.1/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        15
+      ],
+      "output": 16,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 739904,
+      "bias_offset": 749120,
+      "mult_offset": 749248,
+      "shift_offset": 749312,
+      "lut_offset": 749376
+    },
+    {
+      "index": 16,
+      "name": "/model.4/m/m.1/Add",
+      "op": 2,
+      "inputs": [
+        14,
+        16
+      ],
+      "output": 17,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 17,
+      "name": "/model.4/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        10
+      ],
+      "output": 18,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 749632,
+      "bias_offset": 751680,
+      "mult_offset": 751808,
+      "shift_offset": 751872,
+      "lut_offset": 751936
+    },
+    {
+      "index": 18,
+      "name": "/model.4/Concat",
+      "op": 3,
+      "inputs": [
+        17,
+        18
+      ],
+      "output": 19,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 19,
+      "name": "/model.4/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        19
+      ],
+      "output": 20,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 752192,
+      "bias_offset": 756288,
+      "mult_offset": 756544,
+      "shift_offset": 756672,
+      "lut_offset": 756736
+    },
+    {
+      "index": 20,
+      "name": "/model.5/conv/Conv",
+      "op": 1,
+      "inputs": [
+        20
+      ],
+      "output": 21,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 756992,
+      "bias_offset": 830720,
+      "mult_offset": 831232,
+      "shift_offset": 831488,
+      "lut_offset": 831616
+    },
+    {
+      "index": 21,
+      "name": "/model.6/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        21
+      ],
+      "output": 22,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 831872,
+      "bias_offset": 840064,
+      "mult_offset": 840320,
+      "shift_offset": 840448,
+      "lut_offset": 840512
+    },
+    {
+      "index": 22,
+      "name": "/model.6/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        22
+      ],
+      "output": 23,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 840768,
+      "bias_offset": 844864,
+      "mult_offset": 845120,
+      "shift_offset": 845248,
+      "lut_offset": 845312
+    },
+    {
+      "index": 23,
+      "name": "/model.6/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        23
+      ],
+      "output": 24,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 845568,
+      "bias_offset": 882432,
+      "mult_offset": 882688,
+      "shift_offset": 882816,
+      "lut_offset": 882880
+    },
+    {
+      "index": 24,
+      "name": "/model.6/m/m.0/Add",
+      "op": 2,
+      "inputs": [
+        22,
+        24
+      ],
+      "output": 25,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 25,
+      "name": "/model.6/m/m.1/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        25
+      ],
+      "output": 26,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 883136,
+      "bias_offset": 887232,
+      "mult_offset": 887488,
+      "shift_offset": 887616,
+      "lut_offset": 887680
+    },
+    {
+      "index": 26,
+      "name": "/model.6/m/m.1/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        26
+      ],
+      "output": 27,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 887936,
+      "bias_offset": 924800,
+      "mult_offset": 925056,
+      "shift_offset": 925184,
+      "lut_offset": 925248
+    },
+    {
+      "index": 27,
+      "name": "/model.6/m/m.1/Add",
+      "op": 2,
+      "inputs": [
+        25,
+        27
+      ],
+      "output": 28,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 28,
+      "name": "/model.6/m/m.2/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        28
+      ],
+      "output": 29,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 925504,
+      "bias_offset": 929600,
+      "mult_offset": 929856,
+      "shift_offset": 929984,
+      "lut_offset": 930048
+    },
+    {
+      "index": 29,
+      "name": "/model.6/m/m.2/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        29
+      ],
+      "output": 30,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 930304,
+      "bias_offset": 967168,
+      "mult_offset": 967424,
+      "shift_offset": 967552,
+      "lut_offset": 967616
+    },
+    {
+      "index": 30,
+      "name": "/model.6/m/m.2/Add",
+      "op": 2,
+      "inputs": [
+        28,
+        30
+      ],
+      "output": 31,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 31,
+      "name": "/model.6/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        21
+      ],
+      "output": 32,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 967872,
+      "bias_offset": 976064,
+      "mult_offset": 976320,
+      "shift_offset": 976448,
+      "lut_offset": 976512
+    },
+    {
+      "index": 32,
+      "name": "/model.6/Concat",
+      "op": 3,
+      "inputs": [
+        31,
+        32
+      ],
+      "output": 33,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 33,
+      "name": "/model.6/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        33
+      ],
+      "output": 34,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 976768,
+      "bias_offset": 993152,
+      "mult_offset": 993664,
+      "shift_offset": 993920,
+      "lut_offset": 994048
+    },
+    {
+      "index": 34,
+      "name": "/model.7/conv/Conv",
+      "op": 1,
+      "inputs": [
+        34
+      ],
+      "output": 35,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 994304,
+      "bias_offset": 1289216,
+      "mult_offset": 1290240,
+      "shift_offset": 1290752,
+      "lut_offset": 1291008
+    },
+    {
+      "index": 35,
+      "name": "/model.8/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        35
+      ],
+      "output": 36,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1291264,
+      "bias_offset": 1324032,
+      "mult_offset": 1324544,
+      "shift_offset": 1324800,
+      "lut_offset": 1324928
+    },
+    {
+      "index": 36,
+      "name": "/model.8/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        36
+      ],
+      "output": 37,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1325184,
+      "bias_offset": 1341568,
+      "mult_offset": 1342080,
+      "shift_offset": 1342336,
+      "lut_offset": 1342464
+    },
+    {
+      "index": 37,
+      "name": "/model.8/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        37
+      ],
+      "output": 38,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 1342720,
+      "bias_offset": 1490176,
+      "mult_offset": 1490688,
+      "shift_offset": 1490944,
+      "lut_offset": 1491072
+    },
+    {
+      "index": 38,
+      "name": "/model.8/m/m.0/Add",
+      "op": 2,
+      "inputs": [
+        36,
+        38
+      ],
+      "output": 39,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 39,
+      "name": "/model.8/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        35
+      ],
+      "output": 40,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1491328,
+      "bias_offset": 1524096,
+      "mult_offset": 1524608,
+      "shift_offset": 1524864,
+      "lut_offset": 1524992
+    },
+    {
+      "index": 40,
+      "name": "/model.8/Concat",
+      "op": 3,
+      "inputs": [
+        39,
+        40
+      ],
+      "output": 41,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 41,
+      "name": "/model.8/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        41
+      ],
+      "output": 42,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1525248,
+      "bias_offset": 1590784,
+      "mult_offset": 1591808,
+      "shift_offset": 1592320,
+      "lut_offset": 1592576
+    },
+    {
+      "index": 42,
+      "name": "/model.9/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        42
+      ],
+      "output": 43,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1592832,
+      "bias_offset": 1625600,
+      "mult_offset": 1626112,
+      "shift_offset": 1626368,
+      "lut_offset": 1626496
+    },
+    {
+      "index": 43,
+      "name": "/model.9/m/MaxPool",
+      "op": 5,
+      "inputs": [
+        43
+      ],
+      "output": 44,
+      "kernel": 5,
+      "stride": 1,
+      "pad": 2,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 44,
+      "name": "/model.9/m_1/MaxPool",
+      "op": 5,
+      "inputs": [
+        44
+      ],
+      "output": 45,
+      "kernel": 5,
+      "stride": 1,
+      "pad": 2,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 45,
+      "name": "/model.9/m_2/MaxPool",
+      "op": 5,
+      "inputs": [
+        45
+      ],
+      "output": 46,
+      "kernel": 5,
+      "stride": 1,
+      "pad": 2,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 46,
+      "name": "/model.9/Concat",
+      "op": 3,
+      "inputs": [
+        43,
+        44,
+        45,
+        46
+      ],
+      "output": 47,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 47,
+      "name": "/model.9/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        47
+      ],
+      "output": 48,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1626752,
+      "bias_offset": 1757824,
+      "mult_offset": 1758848,
+      "shift_offset": 1759360,
+      "lut_offset": 1759616
+    },
+    {
+      "index": 48,
+      "name": "/model.10/conv/Conv",
+      "op": 1,
+      "inputs": [
+        48
+      ],
+      "output": 49,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1759872,
+      "bias_offset": 1792640,
+      "mult_offset": 1793152,
+      "shift_offset": 1793408,
+      "lut_offset": 1793536
+    },
+    {
+      "index": 49,
+      "name": "/model.11/Resize",
+      "op": 4,
+      "inputs": [
+        49
+      ],
+      "output": 50,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 50,
+      "name": "/model.12/Concat",
+      "op": 3,
+      "inputs": [
+        50,
+        34
+      ],
+      "output": 51,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 51,
+      "name": "/model.13/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        51
+      ],
+      "output": 52,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1793792,
+      "bias_offset": 1810176,
+      "mult_offset": 1810432,
+      "shift_offset": 1810560,
+      "lut_offset": 1810624
+    },
+    {
+      "index": 52,
+      "name": "/model.13/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        52
+      ],
+      "output": 53,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1810880,
+      "bias_offset": 1814976,
+      "mult_offset": 1815232,
+      "shift_offset": 1815360,
+      "lut_offset": 1815424
+    },
+    {
+      "index": 53,
+      "name": "/model.13/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        53
+      ],
+      "output": 54,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 1815680,
+      "bias_offset": 1852544,
+      "mult_offset": 1852800,
+      "shift_offset": 1852928,
+      "lut_offset": 1852992
+    },
+    {
+      "index": 54,
+      "name": "/model.13/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        51
+      ],
+      "output": 55,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1853248,
+      "bias_offset": 1869632,
+      "mult_offset": 1869888,
+      "shift_offset": 1870016,
+      "lut_offset": 1870080
+    },
+    {
+      "index": 55,
+      "name": "/model.13/Concat",
+      "op": 3,
+      "inputs": [
+        54,
+        55
+      ],
+      "output": 56,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 56,
+      "name": "/model.13/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        56
+      ],
+      "output": 57,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1870336,
+      "bias_offset": 1886720,
+      "mult_offset": 1887232,
+      "shift_offset": 1887488,
+      "lut_offset": 1887616
+    },
+    {
+      "index": 57,
+      "name": "/model.14/conv/Conv",
+      "op": 1,
+      "inputs": [
+        57
+      ],
+      "output": 58,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1887872,
+      "bias_offset": 1896064,
+      "mult_offset": 1896320,
+      "shift_offset": 1896448,
+      "lut_offset": 1896512
+    },
+    {
+      "index": 58,
+      "name": "/model.15/Resize",
+      "op": 4,
+      "inputs": [
+        58
+      ],
+      "output": 59,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 59,
+      "name": "/model.16/Concat",
+      "op": 3,
+      "inputs": [
+        59,
+        20
+      ],
+      "output": 60,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 60,
+      "name": "/model.17/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        60
+      ],
+      "output": 61,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1896768,
+      "bias_offset": 1900864,
+      "mult_offset": 1900992,
+      "shift_offset": 1901056,
+      "lut_offset": 1901120
+    },
+    {
+      "index": 61,
+      "name": "/model.17/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        61
+      ],
+      "output": 62,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1901376,
+      "bias_offset": 1902400,
+      "mult_offset": 1902528,
+      "shift_offset": 1902592,
+      "lut_offset": 1902656
+    },
+    {
+      "index": 62,
+      "name": "/model.17/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        62
+      ],
+      "output": 63,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 1902912,
+      "bias_offset": 1912128,
+      "mult_offset": 1912256,
+      "shift_offset": 1912320,
+      "lut_offset": 1912384
+    },
+    {
+      "index": 63,
+      "name": "/model.17/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        60
+      ],
+      "output": 64,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1912640,
+      "bias_offset": 1916736,
+      "mult_offset": 1916864,
+      "shift_offset": 1916928,
+      "lut_offset": 1916992
+    },
+    {
+      "index": 64,
+      "name": "/model.17/Concat",
+      "op": 3,
+      "inputs": [
+        63,
+        64
+      ],
+      "output": 65,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 65,
+      "name": "/model.17/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        65
+      ],
+      "output": 66,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1917248,
+      "bias_offset": 1921344,
+      "mult_offset": 1921600,
+      "shift_offset": 1921728,
+      "lut_offset": 1921792
+    },
+    {
+      "index": 66,
+      "name": "/model.18/conv/Conv",
+      "op": 1,
+      "inputs": [
+        66
+      ],
+      "output": 67,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 1922048,
+      "bias_offset": 1958912,
+      "mult_offset": 1959168,
+      "shift_offset": 1959296,
+      "lut_offset": 1959360
+    },
+    {
+      "index": 67,
+      "name": "/model.19/Concat",
+      "op": 3,
+      "inputs": [
+        67,
+        58
+      ],
+      "output": 68,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 68,
+      "name": "/model.20/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        68
+      ],
+      "output": 69,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1959616,
+      "bias_offset": 1967808,
+      "mult_offset": 1968064,
+      "shift_offset": 1968192,
+      "lut_offset": 1968256
+    },
+    {
+      "index": 69,
+      "name": "/model.20/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        69
+      ],
+      "output": 70,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 1968512,
+      "bias_offset": 1972608,
+      "mult_offset": 1972864,
+      "shift_offset": 1972992,
+      "lut_offset": 1973056
+    },
+    {
+      "index": 70,
+      "name": "/model.20/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        70
+      ],
+      "output": 71,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 1973312,
+      "bias_offset": 2010176,
+      "mult_offset": 2010432,
+      "shift_offset": 2010560,
+      "lut_offset": 2010624
+    },
+    {
+      "index": 71,
+      "name": "/model.20/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        68
+      ],
+      "output": 72,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2010880,
+      "bias_offset": 2019072,
+      "mult_offset": 2019328,
+      "shift_offset": 2019456,
+      "lut_offset": 2019520
+    },
+    {
+      "index": 72,
+      "name": "/model.20/Concat",
+      "op": 3,
+      "inputs": [
+        71,
+        72
+      ],
+      "output": 73,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 73,
+      "name": "/model.20/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        73
+      ],
+      "output": 74,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2019776,
+      "bias_offset": 2036160,
+      "mult_offset": 2036672,
+      "shift_offset": 2036928,
+      "lut_offset": 2037056
+    },
+    {
+      "index": 74,
+      "name": "/model.21/conv/Conv",
+      "op": 1,
+      "inputs": [
+        74
+      ],
+      "output": 75,
+      "kernel": 3,
+      "stride": 2,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 2037312,
+      "bias_offset": 2184768,
+      "mult_offset": 2185280,
+      "shift_offset": 2185536,
+      "lut_offset": 2185664
+    },
+    {
+      "index": 75,
+      "name": "/model.22/Concat",
+      "op": 3,
+      "inputs": [
+        75,
+        49
+      ],
+      "output": 76,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 76,
+      "name": "/model.23/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        76
+      ],
+      "output": 77,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2185920,
+      "bias_offset": 2218688,
+      "mult_offset": 2219200,
+      "shift_offset": 2219456,
+      "lut_offset": 2219584
+    },
+    {
+      "index": 77,
+      "name": "/model.23/m/m.0/cv1/conv/Conv",
+      "op": 1,
+      "inputs": [
+        77
+      ],
+      "output": 78,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2219840,
+      "bias_offset": 2236224,
+      "mult_offset": 2236736,
+      "shift_offset": 2236992,
+      "lut_offset": 2237120
+    },
+    {
+      "index": 78,
+      "name": "/model.23/m/m.0/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        78
+      ],
+      "output": 79,
+      "kernel": 3,
+      "stride": 1,
+      "pad": 1,
+      "flags": 1,
+      "weight_offset": 2237376,
+      "bias_offset": 2384832,
+      "mult_offset": 2385344,
+      "shift_offset": 2385600,
+      "lut_offset": 2385728
+    },
+    {
+      "index": 79,
+      "name": "/model.23/cv2/conv/Conv",
+      "op": 1,
+      "inputs": [
+        76
+      ],
+      "output": 80,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2385984,
+      "bias_offset": 2418752,
+      "mult_offset": 2419264,
+      "shift_offset": 2419520,
+      "lut_offset": 2419648
+    },
+    {
+      "index": 80,
+      "name": "/model.23/Concat",
+      "op": 3,
+      "inputs": [
+        79,
+        80
+      ],
+      "output": 81,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 0,
+      "weight_offset": 0,
+      "bias_offset": 0,
+      "mult_offset": 0,
+      "shift_offset": 0,
+      "lut_offset": 0
+    },
+    {
+      "index": 81,
+      "name": "/model.23/cv3/conv/Conv",
+      "op": 1,
+      "inputs": [
+        81
+      ],
+      "output": 82,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 1,
+      "weight_offset": 2419904,
+      "bias_offset": 2485440,
+      "mult_offset": 2486464,
+      "shift_offset": 2486976,
+      "lut_offset": 2487232
+    },
+    {
+      "index": 82,
+      "name": "/model.24/m.0/Conv",
+      "op": 1,
+      "inputs": [
+        66
+      ],
+      "output": 83,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 2,
+      "weight_offset": 2487488,
+      "bias_offset": 2503808,
+      "mult_offset": 2504832,
+      "shift_offset": 2505344,
+      "lut_offset": 0
+    },
+    {
+      "index": 83,
+      "name": "/model.24/m.1/Conv",
+      "op": 1,
+      "inputs": [
+        74
+      ],
+      "output": 84,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 2,
+      "weight_offset": 2505600,
+      "bias_offset": 2538240,
+      "mult_offset": 2539264,
+      "shift_offset": 2539776,
+      "lut_offset": 0
+    },
+    {
+      "index": 84,
+      "name": "/model.24/m.2/Conv",
+      "op": 1,
+      "inputs": [
+        82
+      ],
+      "output": 85,
+      "kernel": 1,
+      "stride": 1,
+      "pad": 0,
+      "flags": 2,
+      "weight_offset": 2540032,
+      "bias_offset": 2605312,
+      "mult_offset": 2606336,
+      "shift_offset": 2606848,
+      "lut_offset": 0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+QUARTUS_VERSION = "25.1"
+DATE = "2026.07.30.00:00:00"
+PROJECT_REVISION = "channel_simulator"

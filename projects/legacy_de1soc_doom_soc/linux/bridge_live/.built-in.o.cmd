@@ -1,0 +1,1 @@
+cmd_/c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/bridge_live/built-in.o :=  rm -f /c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/bridge_live/built-in.o; arm-linux-gnueabihf-ar rcsD /c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/bridge_live/built-in.o

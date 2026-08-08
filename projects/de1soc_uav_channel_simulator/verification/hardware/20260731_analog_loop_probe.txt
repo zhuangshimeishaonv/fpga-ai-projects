@@ -1,0 +1,54 @@
+DE1-SoC analog loop active probe
+Date: 2026-07-31 (Asia/Shanghai)
+
+Runtime SHA256
+E4F7E6184CB5054B30DA037127ECD0D6846783B9B2978B7010720EACD5277E0B
+
+Baseline capture
+ADC0 count=8192 min=1994 max=2039 span=45 mean=2015.89 std=11.18
+ADC1 count=8192 min=2024 max=2052 span=28 mean=2038.27 std=6.19
+
+LTC2607 command verification
+- I2C global address 0x73 acknowledged every transaction.
+- Write-and-update command 0x30/0x31 returned zero DAC errors.
+
+DAC-A step test
+code=4096:  ADC0 mean=2017.14 span=46
+code=57344: ADC0 mean=2016.93 span=46
+observed mean delta=-0.21 ADC code
+
+DAC-B step test
+code=4096:  ADC1 mean=2037.62 span=28
+code=57344: ADC1 mean=2038.12 span=26
+observed mean delta=+0.50 ADC code
+
+Cross-channel observation
+Neither ADC channel changed materially during either DAC-A or DAC-B step.
+
+Runtime post-test
+PC=0x068042B0 CPSR=0x200001D3 mode=Supervisor
+heartbeat=21796 adc_samples=7938267 frames=59072
+CHANNEL_RUNTIME_POST_NETWORK_PASS
+
+Conclusion
+Digital control, I2C acknowledgement, ADC sampling and display progress are
+healthy. The low/high DAC code steps are not reaching either AD7928 input.
+Inspect the external DAC output terminals, reference/power, common analog
+ground and J15 pin orientation before changing FPGA logic.
+
+Display diagnosis and software correction
+- The pre-fix framebuffer showed fixed-baseline vertical bars and an empty
+  CIR/PDP panel.  With spans of only 44 and 29 codes, the old full-scale
+  mapping produced less than one pixel of visible motion.
+- The runtime was changed to independent ADC0/ADC1 rolling polylines with
+  adaptive DC tracking and gain, sweep clearing, measured span readout, and a
+  populated CIR magnitude/PDP panel derived from the golden channel data.
+- Corrected runtime SHA256:
+  6CD1086D4C5BE82442A86A9A3402E5C092040D9D7D03E0A6413056EA09F4BF80
+- Corrected runtime JTAG gate:
+  CHANNEL_RUNTIME_ADC_DAC_GPU_NETWORK_STABLE_PASS
+- Corrected framebuffer evidence:
+  visible_fb_scope_fix_20260731.png
+- Observed corrected status: ADC0 span 41, ADC1 span 23, DAC errors 0,
+  analog loop running.  Visible traces prove the display path; they do not by
+  themselves prove the temporary analog loopback wiring.

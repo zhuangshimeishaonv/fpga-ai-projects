@@ -1,0 +1,31 @@
+{
+  "format": "tiny_llm_ddr_layout_v2",
+  "address_width_bits": 32,
+  "endianness": "little",
+  "channels": [
+    {"name": "ddr3_ch0", "base": "0x00000000", "size": "0x80000000"},
+    {"name": "ddr3_ch1", "base": "0x80000000", "size": "0x80000000"}
+  ],
+  "regions": [
+    {"name": "metadata", "base": "0x00000000", "size": "0x00100000", "channel": 0},
+    {"name": "model", "base": "0x00100000", "size": "0x0ff00000", "channel": 0},
+    {"name": "model_growth", "base": "0x10000000", "size": "0x70000000", "channel": 0},
+    {"name": "kv_cache", "base": "0x80000000", "size": "0x01000000", "channel": 1},
+    {"name": "activations", "base": "0x81000000", "size": "0x04000000", "channel": 1},
+    {"name": "command_queue", "base": "0x85000000", "size": "0x00100000", "channel": 1},
+    {"name": "results", "base": "0x85100000", "size": "0x00100000", "channel": 1},
+    {"name": "workspace", "base": "0x85200000", "size": "0x7ae00000", "channel": 1}
+  ],
+  "metadata_segments": {
+    "header": "0x00000000",
+    "tensor_table": "0x00001000",
+    "manifest_json": "0x00010000",
+    "tokenizer_json": "0x00080000"
+  },
+  "accelerator_control": {
+    "base": "0x100200000",
+    "size": "0x00010000",
+    "note": "AXI4-Lite control window outside the 4 GiB DDR address range"
+  }
+}
+

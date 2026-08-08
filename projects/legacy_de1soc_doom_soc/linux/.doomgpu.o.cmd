@@ -1,0 +1,1 @@
+cmd_/c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/doomgpu.o := /c/Users/minga/Desktop/vps/de1soc_doom_soc/build/linux-3.12/toolchain/gcc-linaro-arm-linux-gnueabihf-4.8-2013.08_win32/bin/arm-linux-gnueabihf-ld -EL   -r -o /c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/doomgpu.o /c/Users/minga/Desktop/vps/de1soc_doom_soc/linux/driver/doomgpu_drv.o 

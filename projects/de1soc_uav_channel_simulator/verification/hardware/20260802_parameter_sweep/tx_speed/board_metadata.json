@@ -1,0 +1,18 @@
+{
+  "case": "tx_speed",
+  "config": [
+    3,
+    4,
+    2,
+    1,
+    11,
+    4,
+    80,
+    20,
+    250000000
+  ],
+  "frames": 8,
+  "paths": 80,
+  "generation_seconds": 1.3280000000013388,
+  "board_crc32": "DA80F46E"
+}

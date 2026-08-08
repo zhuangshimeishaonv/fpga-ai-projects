@@ -1,0 +1,39 @@
+// SPDX-License-Identifier: (GPL-2.0 OR BSD-2-Clause)
+/*
+ * Static Device Tree include for kernels with shared-dma-pool/CMA support.
+ * Include this from the board .dts; this is intentionally not a runtime
+ * overlay because the deployed Linux 3.12 tree has no reliable overlay ABI.
+ */
+
+/ {
+	reserved-memory {
+		#address-cells = <1>;
+		#size-cells = <1>;
+		ranges;
+
+		/*
+		 * The driver allocates 32 MiB with dma_alloc_coherent(). Make the
+		 * global CMA pool larger than that to leave alignment headroom.
+		 * Do not add dma-coherent: the F2SDRAM master does not use ACP.
+		 */
+		doomgpu_cma: doomgpu-cma {
+			compatible = "shared-dma-pool";
+			reusable;
+			size = <0x04000000>;       /* 64 MiB */
+			alignment = <0x00100000>;  /* 1 MiB */
+			linux,cma-default;
+		};
+	};
+};
+
+&soc {
+	doomgpu: doomgpu@ff230000 {
+		compatible = "codex,de1soc-doomgpu-1.0";
+		reg = <0xff230000 0x00001000>;
+		interrupt-parent = <&intc>;
+		/* GIC SPI 72 is encoded as SPI index 40, level-high. */
+		interrupts = <0 40 4>;
+		memory-region = <&doomgpu_cma>;
+		status = "okay";
+	};
+};

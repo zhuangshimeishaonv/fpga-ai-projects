@@ -1,0 +1,26 @@
+echo DoomGPU: loading FPGA fabric image
+if fatload mmc 0:1 0x04000000 soc_system.rbf; then
+    if fpga load 0 0x04000000 ${filesize}; then
+        bridge enable
+    else
+        echo DoomGPU ERROR: FPGA configuration failed
+        exit
+    fi
+else
+    echo DoomGPU ERROR: soc_system.rbf not found
+    exit
+fi
+
+echo DoomGPU: loading Linux kernel and device tree
+if fatload mmc 0:1 0x01000000 zImage; then
+    if fatload mmc 0:1 0x02000000 socfpga.dtb; then
+        setenv bootargs console=ttyS0,115200 root=/dev/mmcblk0p2 rw rootwait
+        bootz 0x01000000 - 0x02000000
+    else
+        echo DoomGPU ERROR: socfpga.dtb not found
+        exit
+    fi
+else
+    echo DoomGPU ERROR: zImage not found
+    exit
+fi

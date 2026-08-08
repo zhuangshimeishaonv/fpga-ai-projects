@@ -1,0 +1,829 @@
+Open On-Chip Debugger 0.11.0-R22.4
+Licensed under GNU GPL v2
+For bug reports, read
+	http://openocd.org/doc/doxygen/bugs.html
+Info : only one transport option; autoselect 'jtag'
+Info : Application name is OpenOCD.20260728100137
+Info : No cable specified, so will be searching for cables
+Connecting to server(s) [.                   ]
+Info : At present, The first hardware cable will be used [1 cable(s) detected]
+Info : Cable 1: device_name=(null), hw_name=DE-SoC, server=(null), port=USB-1, chain_id=000000000161ade0, persistent_id=1, chain_type=0, features=2048, server_version_info=Version 25.1std.0 Build 1129 10/21/2025 SC Standard Edition
+Info : TAP position 0 (4BA00477) has 0 SLD nodes
+Info : TAP position 1 (2D120DD) has 0 SLD nodes
+Info : Discovered 2 TAP devices
+Info : Detected device (tap_position=0) device_id=4ba00477, instruction_length=4, features=0, device_name=SOCVHPS
+Info : Found a ARM device at tap_position 0. Currently assume it is JTAG-DP capable
+Info : Detected device (tap_position=1) device_id=02d120dd, instruction_length=10, features=4, device_name=5CSE(BA5|MA5)/5CSTFD5D5/..
+Info : Found an Intel device at tap_position 1.Currently assuming it is SLD Hub
+Info : This adapter doesn't support configurable speed
+Info : JTAG tap: de1soc.hps tap/device found: 0x4ba00477 (mfg: 0x23b (ARM Ltd), part: 0xba00, ver: 0x4)
+Info : JTAG tap: de1soc.fpga tap/device found: 0x02d120dd (mfg: 0x06e (Altera), part: 0x2d12, ver: 0x0)
+Info : DAP transaction stalled (WAIT) - slowing down
+Info : DAP transaction stalled during replay (WAIT) - resending
+Info : DAP transaction stalled (WAIT) - slowing down
+Info : de1soc.cpu0: hardware has 6 breakpoints, 4 watchpoints
+Info : starting gdb server for de1soc.cpu0 on 3333
+Info : Listening on port 3333 for gdb connections
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+Info : de1soc.cpu0: MPIDR level2 0, cluster 0, core 0, multi core, no SMT
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0xa80f01d3 pc: 0x01032a10
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=0 pc (/32): 0x01032a10
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01032ea0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=1 pc (/32): 0x01032ea0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f95c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=2 pc (/32): 0x0102f95c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0102f21c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=3 pc (/32): 0x0102f21c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037fac
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=4 pc (/32): 0x01037fac
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01029c84
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=5 pc (/32): 0x01029c84
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=6 pc (/32): 0x0102f2c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x080f01f3 pc: 0x0105331e
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=7 pc (/32): 0x0105331e
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0100c8d0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=8 pc (/32): 0x0100c8d0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f8e0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=9 pc (/32): 0x0102f8e0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103ff80
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=10 pc (/32): 0x0103ff80
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103817c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=11 pc (/32): 0x0103817c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=12 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01033520
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=13 pc (/32): 0x01033520
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01f3 pc: 0x0105332c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=14 pc (/32): 0x0105332c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=15 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0102f9b8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=16 pc (/32): 0x0102f9b8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037ff4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=17 pc (/32): 0x01037ff4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037fa8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=18 pc (/32): 0x01037fa8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=19 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2b0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=20 pc (/32): 0x0102f2b0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x0105330e
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=21 pc (/32): 0x0105330e
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=22 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f97c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=23 pc (/32): 0x0102f97c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0100d2e0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=24 pc (/32): 0x0100d2e0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010380b4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=25 pc (/32): 0x010380b4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103806c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=26 pc (/32): 0x0103806c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x080f01d3 pc: 0x01036520
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=27 pc (/32): 0x01036520
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01033498
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=28 pc (/32): 0x01033498
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f1a0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=29 pc (/32): 0x0102f1a0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=30 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0100c8d8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=31 pc (/32): 0x0100c8d8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103811c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=32 pc (/32): 0x0103811c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038144
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=33 pc (/32): 0x01038144
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=34 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f288
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=35 pc (/32): 0x0102f288
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0103341c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=36 pc (/32): 0x0103341c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=37 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f92c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=38 pc (/32): 0x0102f92c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037780
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=39 pc (/32): 0x01037780
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f60
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=40 pc (/32): 0x01037f60
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f288
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=41 pc (/32): 0x0102f288
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x01053324
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=42 pc (/32): 0x01053324
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x010376c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=43 pc (/32): 0x010376c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037d88
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=44 pc (/32): 0x01037d88
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038094
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=45 pc (/32): 0x01038094
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=46 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103e0a0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=47 pc (/32): 0x0103e0a0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=48 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f92c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=49 pc (/32): 0x0102f92c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037790
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=50 pc (/32): 0x01037790
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103817c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=51 pc (/32): 0x0103817c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=52 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0xa80f01f3 pc: 0x01052204
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=53 pc (/32): 0x01052204
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f998
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=54 pc (/32): 0x0102f998
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=55 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037ff4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=56 pc (/32): 0x01037ff4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=57 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x010538a8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=58 pc (/32): 0x010538a8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010334b8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=59 pc (/32): 0x010334b8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0100c90c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=60 pc (/32): 0x0100c90c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=61 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f48
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=62 pc (/32): 0x01037f48
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038030
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=63 pc (/32): 0x01038030
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=64 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01033400
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=65 pc (/32): 0x01033400
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103e0a8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=66 pc (/32): 0x0103e0a8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f8e0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=67 pc (/32): 0x0102f8e0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010380e4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=68 pc (/32): 0x010380e4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=69 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01033594
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=70 pc (/32): 0x01033594
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x01053324
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=71 pc (/32): 0x01053324
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f95c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=72 pc (/32): 0x0102f95c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x010377e0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=73 pc (/32): 0x010377e0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010380b4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=74 pc (/32): 0x010380b4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=75 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01032a08
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=76 pc (/32): 0x01032a08
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01033500
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=77 pc (/32): 0x01033500
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x010374fc
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=78 pc (/32): 0x010374fc
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103e148
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=79 pc (/32): 0x0103e148
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f94
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=80 pc (/32): 0x01037f94
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038174
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=81 pc (/32): 0x01038174
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=82 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2a0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=83 pc (/32): 0x0102f2a0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103353c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=84 pc (/32): 0x0103353c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f994
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=85 pc (/32): 0x0102f994
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037790
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=86 pc (/32): 0x01037790
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103810c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=87 pc (/32): 0x0103810c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=88 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2d8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=89 pc (/32): 0x0102f2d8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x01052380
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=90 pc (/32): 0x01052380
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01037540
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=91 pc (/32): 0x01037540
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037ff4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=92 pc (/32): 0x01037ff4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f5c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=93 pc (/32): 0x01037f5c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=94 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01033508
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=95 pc (/32): 0x01033508
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01034e5c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=96 pc (/32): 0x01034e5c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f960
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=97 pc (/32): 0x0102f960
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0100d2e8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=98 pc (/32): 0x0100d2e8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037fa8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=99 pc (/32): 0x01037fa8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038154
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=100 pc (/32): 0x01038154
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=101 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01033580
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=102 pc (/32): 0x01033580
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x010352ec
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=103 pc (/32): 0x010352ec
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0100c90c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=104 pc (/32): 0x0100c90c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0100d2c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=105 pc (/32): 0x0100d2c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f78
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=106 pc (/32): 0x01037f78
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=107 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f288
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=108 pc (/32): 0x0102f288
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x01033900
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=109 pc (/32): 0x01033900
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=110 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=111 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037f48
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=112 pc (/32): 0x01037f48
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=113 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f270
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=114 pc (/32): 0x0102f270
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=115 pc (/32): 0x0102f2c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f97c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=116 pc (/32): 0x0102f97c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f240
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=117 pc (/32): 0x0102f240
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010381ac
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=118 pc (/32): 0x010381ac
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038334
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=119 pc (/32): 0x01038334
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01f3 pc: 0x0105330e
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=120 pc (/32): 0x0105330e
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x080f01d3 pc: 0x010357d0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=121 pc (/32): 0x010357d0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f92c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=122 pc (/32): 0x0102f92c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=123 pc (/32): 0x0102f2c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103815c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=124 pc (/32): 0x0103815c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=125 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x0102fd18
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=126 pc (/32): 0x0102fd18
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f270
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=127 pc (/32): 0x0102f270
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=128 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=129 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038094
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=130 pc (/32): 0x01038094
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=131 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in Thumb state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01f3 pc: 0x01052380
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=132 pc (/32): 0x01052380
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f270
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=133 pc (/32): 0x0102f270
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f92c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=134 pc (/32): 0x0102f92c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0103811c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=135 pc (/32): 0x0103811c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037fa8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=136 pc (/32): 0x01037fa8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=137 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f2d8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=138 pc (/32): 0x0102f2d8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0xa80f01d3 pc: 0x0103381c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=139 pc (/32): 0x0103381c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f92c
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=140 pc (/32): 0x0102f92c
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f9c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=141 pc (/32): 0x0102f9c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=142 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038154
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=143 pc (/32): 0x01038154
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=144 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0xa80f01d3 pc: 0x01033548
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=145 pc (/32): 0x01033548
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0102fce8
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=146 pc (/32): 0x0102fce8
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f960
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=147 pc (/32): 0x0102f960
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01037620
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=148 pc (/32): 0x01037620
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01037790
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=149 pc (/32): 0x01037790
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01038008
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=150 pc (/32): 0x01038008
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c4
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=151 pc (/32): 0x0103c6c4
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0102f288
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=152 pc (/32): 0x0102f288
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=153 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x0100c7e0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=154 pc (/32): 0x0100c7e0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x010380ec
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=155 pc (/32): 0x010380ec
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x680f01d3 pc: 0x01038344
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=156 pc (/32): 0x01038344
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x880f01d3 pc: 0x01045c10
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=157 pc (/32): 0x01045c10
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0103c6c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=158 pc (/32): 0x0103c6c0
+Info : de1soc.cpu0 rev 0, partnum c09, arch f, variant 3, implementor 41
+target halted in ARM state due to debug-request, current mode: Supervisor
+cpsr: 0x280f01d3 pc: 0x0100c8c0
+MMU: enabled, D-Cache: enabled, I-Cache: enabled
+DOOM_PC_SAMPLE index=159 pc (/32): 0x0100c8c0
+DOOM_PC_SAMPLE_PASS count=160
+shutdown command invoked

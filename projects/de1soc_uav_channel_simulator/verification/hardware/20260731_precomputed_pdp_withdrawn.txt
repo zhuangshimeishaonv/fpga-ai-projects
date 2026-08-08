@@ -1,0 +1,23 @@
+WITHDRAWN EVIDENCE - DO NOT USE FOR HARDWARE ACCEPTANCE
+Date: 2026-07-31 (Asia/Shanghai)
+
+The images named visible_fb_matlab_pdp_page1_20260731.png and
+visible_fb_matlab_pdp_interpolated_20260731.png reproduced the MATLAB reference
+shape from a color table calculated on the Windows build machine.  They prove
+only VGA/framebuffer rendering.  They do not prove that the displayed CIR/PDP
+was calculated from the current FPGA state and must not be cited as live
+channel-simulator evidence.
+
+Corrective action
+- Removed generated/channel_matlab_pdp_data.h from the runtime.
+- Removed scripts/generate_matlab_pdp_assets.m.
+- Added independent readback of the actual 41x80 PL snapshot RAM through
+  accelerator words 23/24, gated by capability ID RDB1 at word 25.
+- The replacement runtime derives CIR/PDP levels on the Cortex-A9 from records
+  read through that PL port.  MATLAB data may be used only as a comparison
+  oracle after the live board capture exists.
+
+The prior precomputed runtime SHA256
+505F94427D23B31902E8B4B22056A0E9EBC180CEDDBBE25E58D86BB54A899759
+is withdrawn and must not be released.
+

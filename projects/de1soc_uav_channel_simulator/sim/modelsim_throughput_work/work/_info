@@ -1,0 +1,87 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/minga/Desktop/vps/de1soc_uav_channel_simulator_work/sim/modelsim_throughput_work
+T_opt
+!s110 1785492205
+VlF7=Eo>L3Kj6=lomI9h2?2
+04 21 4 work tb_channel_throughput fast 0
+=1-fc5cee562801-6a6c72ed-b9-abc
+o-quiet -auto_acc_if_foreign -work work
+n@_opt
+OL;O;10.4;61
+vchannel_history_ram
+Z1 DXx6 sv_std 3 std 0 22 WmjPaeP=7F5?QFXzJ>D[Q2
+Z2 !s110 1785492202
+!i10b 1
+!s100 LZWJFN=SC8a5J^RjdU^9o3
+IAP8iA20J1:IRHaNeAg[_[1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 !s105 channel_parallel_convolver_sv_unit
+S1
+R0
+Z5 w1785485858
+Z6 8C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\hardware\rtl\channel_parallel_convolver.sv
+Z7 FC:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\hardware\rtl\channel_parallel_convolver.sv
+L0 755
+Z8 OL;L;10.4;61
+r1
+!s85 0
+31
+Z9 !s108 1785492202.882000
+Z10 !s107 C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\sim\tb_channel_throughput.sv|C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\hardware\rtl\channel_parallel_convolver.sv|
+Z11 !s90 -sv|-work|work|C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\hardware\rtl\channel_parallel_convolver.sv|C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\sim\tb_channel_throughput.sv|
+!i113 0
+Z12 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+vchannel_parallel_convolver
+R1
+R2
+!i10b 1
+!s100 MMSZ6EEgZbX>Ll90R6>W@3
+IVBVgOM;af03Z[<jFIUfmM1
+R3
+R4
+S1
+R0
+R5
+R6
+R7
+L0 25
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+vtb_channel_throughput
+R1
+R2
+!i10b 1
+!s100 1B4CKmd^6bYMEJk^EYTWB1
+I0Ne[cB<Zz^E81RjnQEfDG0
+R3
+!s105 tb_channel_throughput_sv_unit
+S1
+R0
+w1785392892
+8C:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\sim\tb_channel_throughput.sv
+FC:\Users\minga\Desktop\vps\de1soc_uav_channel_simulator_work\sim\tb_channel_throughput.sv
+L0 3
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12

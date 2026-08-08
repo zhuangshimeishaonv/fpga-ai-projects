@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Minimal bc-compatible evaluator for the two integer expressions used by the
+# U-Boot build (binary-size subtraction and hexadecimal BSS-size conversion).
+exec python -c 'import re,sys; s=sys.stdin.read().strip(); base16="ibase=16;" in s; s=s.split(";",1)[-1].strip() if base16 else s; s=re.sub(r"\b[0-9A-F]+\b",lambda m:str(int(m.group(0),16)),s) if base16 else s; print(int(eval(s,{"__builtins__":{}},{})))'

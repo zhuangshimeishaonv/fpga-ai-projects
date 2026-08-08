@@ -1,0 +1,18 @@
+{
+  "case": "tx_circle",
+  "config": [
+    3,
+    4,
+    2,
+    1,
+    5,
+    2,
+    80,
+    20,
+    250000000
+  ],
+  "frames": 8,
+  "paths": 80,
+  "generation_seconds": 1.2810000000026776,
+  "board_crc32": "8114787D"
+}

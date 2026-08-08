@@ -1,0 +1,59 @@
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSEMA5F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY doomgpu_subsystems_smoke_top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY ../build/rtl_smoke
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_global_assignment -name SEED 1
+
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_fifo.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_cmd_assembler.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_raster_core.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_synth_smoke_top.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_csr.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_dma_bounds.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_byte_avalon_bridge.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_vga_timing.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_vga_scanout.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_doom_ops.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/doomgpu_subsystems_smoke_top.sv
+set_global_assignment -name SDC_FILE ../constraints/rtl_smoke.sdc
+
+set_location_assignment PIN_AF14 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
+
+set_location_assignment PIN_AA14 -to KEY[0]
+set_location_assignment PIN_AA15 -to KEY[1]
+set_location_assignment PIN_W15  -to KEY[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to KEY[*]
+
+set_location_assignment PIN_AB12 -to SW[0]
+set_location_assignment PIN_AC12 -to SW[1]
+set_location_assignment PIN_AF9  -to SW[2]
+set_location_assignment PIN_AF10 -to SW[3]
+set_location_assignment PIN_AD11 -to SW[4]
+set_location_assignment PIN_AD12 -to SW[5]
+set_location_assignment PIN_AE11 -to SW[6]
+set_location_assignment PIN_AC9  -to SW[7]
+set_location_assignment PIN_AD10 -to SW[8]
+set_location_assignment PIN_AE12 -to SW[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SW[*]
+
+set_location_assignment PIN_V16 -to LEDR[0]
+set_location_assignment PIN_W16 -to LEDR[1]
+set_location_assignment PIN_V17 -to LEDR[2]
+set_location_assignment PIN_V18 -to LEDR[3]
+set_location_assignment PIN_W17 -to LEDR[4]
+set_location_assignment PIN_W19 -to LEDR[5]
+set_location_assignment PIN_Y19 -to LEDR[6]
+set_location_assignment PIN_W20 -to LEDR[7]
+set_location_assignment PIN_W21 -to LEDR[8]
+set_location_assignment PIN_Y21 -to LEDR[9]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LEDR[*]
+set_instance_assignment -name CURRENT_STRENGTH_NEW 4MA -to LEDR[*]
+set_instance_assignment -name SLEW_RATE 0 -to LEDR[*]
+
+# This project is a compile-only RTL gate. It deliberately has no programming
+# script or release artifact designation.
+
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"

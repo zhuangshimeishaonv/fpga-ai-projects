@@ -1,0 +1,19 @@
+{
+  "format": "xc7k480t_qwen_capacity_report_v1",
+  "matrix_weight_bytes": 1543569408,
+  "scale_bytes": 3188224,
+  "qkv_bias_bytes": 114688,
+  "norm_bytes": 175104,
+  "packed_model_bytes": 1547047424,
+  "model_region_bytes": 1610612736,
+  "model_headroom_bytes": 63565312,
+  "kv_cache_bytes": 234881024,
+  "kv_region_bytes": 251658240,
+  "kv_headroom_bytes": 16777216,
+  "metadata_bytes": 16777216,
+  "model_metadata_kv_bytes": 1798705664,
+  "activation_workspace_bytes": 150994944,
+  "command_results_bytes": 16777216,
+  "staging_bytes": 100663296,
+  "ddr_bytes": 2147483648
+}

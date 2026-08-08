@@ -1,0 +1,7 @@
+config DE1SOC_DOOMGPU
+	tristate "DE1-SoC DoomGPU"
+	depends on OF && HAS_DMA
+	help
+	  Platform driver for the project-specific Doom command GPU attached to
+	  the Cyclone V HPS lightweight and FPGA-to-SDRAM bridges. The driver owns
+	  a coherent DMA arena and exposes a validated misc-device UAPI.

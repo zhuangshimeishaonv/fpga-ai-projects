@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Project Version="1" Minor="7" DIGEST="">
+	<TOOL_VERSION Version="2022.1.2"/>
+	<MODE Name="Post-Synthesis"/>
+	<SYSTEMINFO BOARD="" PART="xc7k480tffg1156-2" ARCH="kintex7" PACKAGE="ffg1156" DEVICE="7k480t" SPEED="-2" LUT="298600" FF="597200" BRAM="955" DSP="1920"/>
+	<HIERARCHY Name="top_wrapper"/>
+	<File Type="HW_HANDOFF" Name="top.hwh" src_db="top.hwdef" DESIGN_HIERARCHY="top_i" BD_TYPE="DEFAULT_BD">
+	</File>
+	<File Type="BDA" Name="top.bda" src_db="top.hwdef">
+	</File>
+	<File Type="HW_HANDOFF" Name="top_axi_smc_0.hwh" src_db="top_axi_smc_0.hwdef" DESIGN_HIERARCHY="top_i/axi_smc/inst" BD_TYPE="SCOPED_BD">
+	</File>
+	<File Type="BIT" Name="top_wrapper.bit" src_db="temp.hdf">
+	</File>
+	<File Type="MMI" Name="top_wrapper.mmi" src_db="temp.hdf">
+	</File>
+	<USEDRESOURCES LUT="69639" FF="70614" BRAM="65" DSP="3"/>
+</Project>
+
